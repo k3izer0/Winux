@@ -4,6 +4,13 @@
 #include "cJSON.h"
 #include "retrieve_colors.h"
 
+typedef struct
+{
+    const char *key;
+    const char *value;
+
+} ColorChanges;
+
 void write_json_into_file(const char *path_of_application, const char *color_args[])
 {
     FILE *file = fopen(path_of_application, "r");
@@ -44,5 +51,6 @@ void write_json_into_file(const char *path_of_application, const char *color_arg
         fclose(file);
         exit(1);
     }
+    buffer[verify] = '\0';
     fclose(file);
 }

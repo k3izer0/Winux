@@ -60,6 +60,8 @@ void retrieve_colors()
 
     fclose(file); // closing the file because I will use the buffer
 
+    buffer[verify] = '\0';
+
     // using cJSON now to get sum colors
 
     cJSON *root = cJSON_Parse(buffer);
