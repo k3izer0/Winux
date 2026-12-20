@@ -107,8 +107,6 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
         exit(1);
     }
 
-    fputs(json_updated, output);
-
     if (fputs(json_updated, output) == FAIL)
     {
         // needa debug msg here later
@@ -118,6 +116,9 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
         free(buffer);
         exit(1);
     }
+
+    fputs(json_updated, output);
+
     fclose(output);
     free(json_updated);
     cJSON_Delete(json);
