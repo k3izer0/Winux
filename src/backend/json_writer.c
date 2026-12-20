@@ -5,14 +5,7 @@
 #include "json_writer.h"
 #include "retrieve_colors.h"
 
-typedef struct
-{
-    const char *key;
-    const char *value;
-
-} ColorChanges;
-
-void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], int size_of_arr)
+void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr)
 {
     FILE *file = fopen(path_of_application, "r");
 
@@ -65,4 +58,28 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
     }
 
     for (size_t i = 0; i < size_of_arr; i++)
+    {
+        cJSON *new_value = cJSON_CreateString(color_args[i].value);
+
+        if (new_value == NULL)
+        {
+            // needa debug msg here later
+            cJSON_Delete(new_value);
+            cJSON_Delete(json);
+            free(buffer);
+            exit(1);
+        }
+
+        if (!cJSON_ReplaceItemInObjectCaseSensitive(
+                json,
+                color_args[i].key,
+                new_value))
+        {
+            // needa debug msg here later
+            cJSON_Delete(new_value);
+            cJSON_Delete(json);
+            free(buffer);
+            exit(1);
+        }
+    }
 }
