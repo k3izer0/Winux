@@ -36,7 +36,7 @@ const char *outline_variant;
 
 void retrieve_colors()
 {
-    FILE *file = fopen("colors.json", "r");
+    FILE *file = fopen("colors.json", "rb");
 
     fseek(file, 0, SEEK_END); // calculating the size fo the colors.json file
     long size = ftell(file);
