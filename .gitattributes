@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 
 *.c linguist-language=C linguist-detectable=true
 *.h linguist-language=C linguist-detectable=true
 *.py linguist-detectable=false
+=======
+*.c linguist-language=C linguist-detectable=true
+*.h linguist-language=C linguist-detectable=true
+>>>>>>> 41abb25edb96df937086dbdccd7ee3a4076f375e
