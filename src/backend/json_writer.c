@@ -35,6 +35,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
     if (buffer == NULL)
     {
         // needa debug msg here later
+        fclose(file);
         exit(1);
     }
     size_t verify = fread(buffer, 1, (size_t)size_of_json, file);
@@ -121,4 +122,6 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
     free(json_updated);
     cJSON_Delete(json);
     free(buffer);
+
+    // inshallah shi works now
 }
