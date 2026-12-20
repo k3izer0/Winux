@@ -4,6 +4,7 @@
 #include "cJSON.h"
 #include "json_writer.h"
 #include "retrieve_colors.h"
+#define FAIL EOF
 
 void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr)
 {
@@ -82,4 +83,42 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
             exit(1);
         }
     }
+
+    // writing the modified version now
+
+    char *json_updated = cJSON_Print(json);
+
+    if (json_updated == NULL)
+    {
+        // needa debug msg here later
+        cJSON_Delete(json);
+        free(buffer);
+        exit(1);
+    }
+
+    FILE *output = fopen(path_of_application, "w");
+
+    if (output == NULL)
+    {
+        // needa debug msg here later
+        cJSON_Delete(json);
+        free(buffer);
+        exit(1);
+    }
+
+    fputs(json_updated, output);
+
+    if (fputs(json_updated, output) == FAIL)
+    {
+        // needa debug msg here later
+        fclose(output);
+        free(json_updated);
+        cJSON_Delete(json);
+        free(buffer);
+        exit(1);
+    }
+    fclose(output);
+    free(json_updated);
+    cJSON_Delete(json);
+    free(buffer);
 }
