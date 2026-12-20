@@ -1,0 +1,23 @@
+/*
+@author: k3izer0
+
+LICENSE: MIT (read the license terms on github)
+
+before executing winux.exe, you should modify this json 
+in order for the programm to work. 
+
+========= -_- why? -_- =========
+
+you might not want to downlaod tacky borders, but the programm still relies on it.
+If it is not present, the programm will crash. So, simple set <app>: false. 
+
+By default every app is enabled to be true. 
+
+*/
+
+{
+  "tacky_borders": true,
+  "oh_my_posh": true,
+  "cava": true,
+  "terminal": true
+}

@@ -1,0 +1,3 @@
+In case the program doesen't work as intended or doesen't work at all or crashes, 
+you can read the errors here. The error handling will be pretty bad at first probably, 
+but I'll improve it as time goes by
