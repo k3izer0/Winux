@@ -53,4 +53,13 @@ void write_json_into_file(const char *path_of_application, const char *color_arg
     }
     buffer[verify] = '\0';
     fclose(file);
+
+    cJSON *json = cJSON_Parse(buffer);
+
+    if (json == NULL)
+    {
+        // needa debug msg here later
+        free(buffer);
+        exit(1);
+    }
 }
