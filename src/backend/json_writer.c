@@ -8,7 +8,7 @@
 
 void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr)
 {
-    FILE *file = fopen(path_of_application, "r");
+    FILE *file = fopen(path_of_application, "rb");
 
     if (file == NULL)
     {
@@ -97,7 +97,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
         exit(1);
     }
 
-    FILE *output = fopen(path_of_application, "w");
+    FILE *output = fopen(path_of_application, "wb");
 
     if (output == NULL)
     {
