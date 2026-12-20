@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include "cJSON.h"
+#include "json_writer.h"
 #include "retrieve_colors.h"
 
 typedef struct
@@ -11,7 +12,7 @@ typedef struct
 
 } ColorChanges;
 
-void write_json_into_file(const char *path_of_application, const char *color_args[])
+void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], int size_of_arr)
 {
     FILE *file = fopen(path_of_application, "r");
 
@@ -62,4 +63,6 @@ void write_json_into_file(const char *path_of_application, const char *color_arg
         free(buffer);
         exit(1);
     }
+
+    for (size_t i = 0; i < size_of_arr; i++)
 }

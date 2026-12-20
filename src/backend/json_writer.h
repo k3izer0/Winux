@@ -1,0 +1,15 @@
+#ifndef json_writer_c
+#define json_writer_c
+
+#include <stddef.h>
+
+typedef struct
+{
+    const char *key;
+    const char *value;
+
+} ColorChanges;
+
+void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], int size_of_arr)
+
+#endif
