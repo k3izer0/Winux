@@ -1,3 +1,10 @@
+/*@author: k3izer0
+
+LICENSE: MIT (read the license terms on github)
+
+this file changes the json values. It is re-useable, and I can tell it which values to change
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
