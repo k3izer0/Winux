@@ -1,0 +1,133 @@
+/*@author: k3izer0
+
+LICENSE: MIT (read the license terms on github)
+
+this file changes the json values. It is re-useable, and I can tell it which values to change
+*/
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "cJSON.h"
+#include "json_writer.h"
+#include "retrieve_colors.h"
+#define FAIL EOF
+
+void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr)
+{
+    FILE *file = fopen(path_of_application, "rb");
+
+    if (file == NULL)
+    {
+        exit(1);
+    }
+
+    // calc size of the json file
+
+    fseek(file, 0, SEEK_END);
+    long size_of_json = ftell(file);
+    rewind(file);
+
+    if (size_of_json < 0)
+    {
+        // needa debug msg here later
+        fclose(file);
+        exit(1);
+    }
+
+    // creating bufferr & allocating enough memory & reading to memory
+
+    char *buffer = malloc((size_t)size_of_json + 1);
+
+    if (buffer == NULL)
+    {
+        // needa debug msg here later
+        fclose(file);
+        exit(1);
+    }
+    size_t verify = fread(buffer, 1, (size_t)size_of_json, file);
+
+    if (verify != (size_t)size_of_json)
+    {
+        // needa debug msg here later
+        free(buffer);
+        fclose(file);
+        exit(1);
+    }
+    buffer[verify] = '\0';
+    fclose(file);
+
+    cJSON *json = cJSON_Parse(buffer);
+
+    if (json == NULL)
+    {
+        // needa debug msg here later
+        free(buffer);
+        exit(1);
+    }
+
+    for (size_t i = 0; i < size_of_arr; i++)
+    {
+        cJSON *new_value = cJSON_CreateString(color_args[i].value);
+
+        if (new_value == NULL)
+        {
+            // needa debug msg here later
+            cJSON_Delete(new_value);
+            cJSON_Delete(json);
+            free(buffer);
+            exit(1);
+        }
+
+        if (!cJSON_ReplaceItemInObjectCaseSensitive(
+                json,
+                color_args[i].key,
+                new_value))
+        {
+            // needa debug msg here later
+            cJSON_Delete(new_value);
+            cJSON_Delete(json);
+            free(buffer);
+            exit(1);
+        }
+    }
+
+    // writing the modified version now
+
+    char *json_updated = cJSON_Print(json);
+
+    if (json_updated == NULL)
+    {
+        // needa debug msg here later
+        cJSON_Delete(json);
+        free(buffer);
+        exit(1);
+    }
+
+    FILE *output = fopen(path_of_application, "wb");
+
+    if (output == NULL)
+    {
+        // needa debug msg here later
+        cJSON_Delete(json);
+        free(buffer);
+        exit(1);
+    }
+
+    if (fputs(json_updated, output) == FAIL)
+    {
+        // needa debug msg here later
+        fclose(output);
+        free(json_updated);
+        cJSON_Delete(json);
+        free(buffer);
+        exit(1);
+    }
+
+    fclose(output);
+    free(json_updated);
+    cJSON_Delete(json);
+    free(buffer);
+
+    // inshallah shi works now
+}
