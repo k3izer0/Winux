@@ -66,6 +66,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
         exit(1);
     }
 
+    cJSON *desired_scheme = NULL;
     cJSON *target_scheme = cJSON_GetObjectItemCaseSensitive(json, target_name);
     int size_of_the_array = cJSON_GetArraySize(target_scheme);
 
@@ -73,6 +74,12 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
     {
         cJSON *schemes = cJSON_GetArrayItem(target_scheme, i);
         cJSON *scheme_name = cJSON_GetObjectItemCaseSensitive(schemes, name_key);
+
+        if (strcmp(scheme_name->valuestring, obj_name) == 0)
+        {
+            desired_scheme = schemes;
+            break;
+        }
     }
 
     for (size_t i = 0; i < size_of_arr; i++)
