@@ -72,6 +72,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
     for (int i = 0; i < size_of_the_array; i++)
     {
         cJSON *schemes = cJSON_GetArrayItem(target_scheme, i);
+        cJSON *scheme_name = cJSON_GetObjectItemCaseSensitive(schemes, name_key);
     }
 
     for (size_t i = 0; i < size_of_arr; i++)
