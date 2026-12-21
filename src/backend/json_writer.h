@@ -10,6 +10,6 @@ typedef struct
 
 } ColorChanges;
 
-void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr)
+void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr, const char *obj_name, const char *target_name);
 
 #endif

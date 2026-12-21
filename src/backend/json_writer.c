@@ -13,7 +13,7 @@ this file changes the json values. It is re-useable, and I can tell it which val
 #include "retrieve_colors.h"
 #define FAIL EOF
 
-void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr)
+void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr, const char *obj_name, const char *target_name)
 {
     FILE *file = fopen(path_of_application, "rb");
 
@@ -65,6 +65,9 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
         free(buffer);
         exit(1);
     }
+
+    cJSON *target_scheme = cJSON_GetObjectItemCaseSensitive(json, target_name);
+    int size_of_the_array = cJSON_GetArraySize(target_scheme);
 
     for (size_t i = 0; i < size_of_arr; i++)
     {
