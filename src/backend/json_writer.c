@@ -80,6 +80,8 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
             desired_scheme = schemes;
             break;
         }
+
+        // needa add error handling here later on.
     }
 
     for (size_t i = 0; i < size_of_arr; i++)
@@ -96,7 +98,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
         }
 
         if (!cJSON_ReplaceItemInObjectCaseSensitive(
-                json,
+                desired_scheme,
                 color_args[i].key,
                 new_value))
         {
