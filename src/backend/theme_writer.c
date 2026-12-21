@@ -4,6 +4,7 @@
 #include "cJSON.h"
 #include <windows.h>
 #include "retrieve_colors.h"
+#include "json_writer.h"
 
 typedef struct
 {
