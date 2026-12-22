@@ -14,6 +14,11 @@ typedef struct
     const char *rel_path;
 } apps;
 
+char tacky_borders[256];
+char terminal[256];
+char cava[256];
+char oh_my_posh[256];
+
 void write_into_terminal(char path_of_json[])
 {
     ColorChanges terminal_colors[] = {
@@ -82,19 +87,19 @@ void write_theme()
          "LOCAL",
          "\\Packages\\Microsoft.WindowsTerminal_8wekyb3d8bbwe\\LocalState\\settings.json"}};
 
-    char tacky_borders[256];
+    tacky_borders[256];
     strcpy(tacky_borders, home);
     strcat(tacky_borders, app_conf[0].rel_path);
 
-    char terminal[256];
+    terminal[256];
     strcpy(terminal, loc_app_data);
     strcat(terminal, app_conf[3].rel_path);
 
-    char cava[256];
+    cava[256];
     strcpy(cava, home);
     strcat(cava, app_conf[1].rel_path);
 
-    char oh_my_posh[256];
+    oh_my_posh[256];
     strcpy(oh_my_posh, home);
     strcat(oh_my_posh, app_conf[2].rel_path);
 }
