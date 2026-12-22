@@ -13,6 +13,35 @@ typedef struct
     const char *rel_path;
 } apps;
 
+void write_into_terminal(char path_of_json[])
+{
+    ColorChanges terminal_colors[] = {
+        {"background", background},
+        {"foreground", on_surface},
+
+        {"black", surface},
+        {"red", error},
+        {"green", secondary},
+        {"yellow", tertiary},
+        {"blue", primary},
+        {"purple", primary_container},
+        {"cyan", secondary},
+        {"white", on_surface},
+
+        {"brightBlack", outline},
+        {"brightRed", error},
+        {"brightGreen", secondary},
+        {"brightYellow", tertiary},
+        {"brightBlue", primary},
+        {"brightPurple", primary_container},
+        {"brightCyan", on_surface_variant},
+        {"brightWhite", on_surface}};
+
+    int size = sizeof(terminal_colors) / sizeof(terminal_colors[0]);
+
+    write_json_into_file(path_of_json, terminal_colors, size, "Winux", "schemes", "name");
+}
+
 void write_theme()
 {
     const char *home = getenv("USERPROFILE");

@@ -126,6 +126,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
     if (output == NULL)
     {
+
         // needa debug msg here later
         cJSON_Delete(json);
         free(buffer);
