@@ -6,6 +6,7 @@
 #include "retrieve_colors.h"
 #include "json_writer.h"
 #include "flat_json_writer.h"
+#include "color_changes.h"
 
 typedef struct
 {
