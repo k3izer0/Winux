@@ -42,6 +42,19 @@ void write_into_terminal(char path_of_json[])
     write_json_into_file(path_of_json, terminal_colors, size, "Winux", "schemes", "name");
 }
 
+void write_into_oh_my_posh(char path_of_json[])
+{
+    ColorChanges omp_colors[] = {
+        {"os", on_surface},
+        {"pink", tertiary},
+        {"lavender", primary_container},
+        {"blue", primary},
+        {"wight", on_surface},
+        {"text", background}};
+
+    int size = sizeof(omp_colors) / sizeof(omp_colors[0]);
+}
+
 void write_theme()
 {
     const char *home = getenv("USERPROFILE");
