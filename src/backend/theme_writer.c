@@ -5,6 +5,7 @@
 #include <windows.h>
 #include "retrieve_colors.h"
 #include "json_writer.h"
+#include "flat_json_writer.h"
 
 typedef struct
 {
@@ -53,6 +54,12 @@ void write_into_oh_my_posh(char path_of_json[])
         {"text", background}};
 
     int size = sizeof(omp_colors) / sizeof(omp_colors[0]);
+
+    write_json_into_file_flat(
+        path_of_json,
+        omp_colors,
+        sizeof(omp_colors) / sizeof(omp_colors[0]),
+        "palette");
 }
 
 void write_theme()
