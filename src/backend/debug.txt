@@ -2,9 +2,27 @@ In case the program doesen't work as intended or doesen't work at all or crashes
 you can read the errors here. The error handling will be pretty bad at first probably, 
 but I'll improve it as time goes by
 
-2026-12-23 10:38:08 ERROR flat_json_writer.c:26: Json file could not be opened
-2026-12-23 10:38:08 ERROR flat_json_writer.c:26: Json file could not be opened
-2026-12-23 10:38:08 ERROR flat_json_writer.c:26: Json file could not be opened
-2026-12-23 10:38:08 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
-2026-12-23 10:38:08 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
-2026-12-23 10:38:08 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:22 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:22 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:22 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:22 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:22 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:22 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:27 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:27 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:27 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:27 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:27 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:27 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:42 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:42 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:42 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:43:42 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:42 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:43:42 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:44:30 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:44:30 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:44:30 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:44:30 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:44:30 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:44:30 DEBUG flat_json_writer.c:27: wrong path_to_file maybe

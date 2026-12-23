@@ -80,6 +80,8 @@ void write_theme()
 
     init_logger();
 
+    log_debug("write_theme() was called");
+
     const char *home = getenv("USERPROFILE");
     const char *loc_app_data = getenv("LOCALAPPDATA");
     const char *roaming = getenv("APPDATA");
@@ -123,6 +125,8 @@ void write_theme()
     snprintf(cava, sizeof(cava), "%s%s", home, app_conf[1].rel_path);
 
     snprintf(oh_my_posh, sizeof(oh_my_posh), "%s%s", home, app_conf[2].rel_path);
+
+    log_debug("Finished constructing paths");
 
     log_debug("Tacky Borders path: %s", tacky_borders);
     log_debug("Terminal path: %s", terminal);

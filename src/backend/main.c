@@ -7,8 +7,10 @@ int main()
 {
     init_logger();
 
-    write_into_oh_my_posh(terminal);
-    write_into_terminal(oh_my_posh);
+    write_theme();
+
+    write_into_oh_my_posh(oh_my_posh);
+    write_into_terminal(terminal);
 
     return 0;
 }
