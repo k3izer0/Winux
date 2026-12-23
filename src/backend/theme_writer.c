@@ -24,8 +24,6 @@ char oh_my_posh[512];
 void write_into_terminal(char path_of_json[])
 {
 
-    init_logger();
-
     ColorChanges terminal_colors[] = {
         {"background", background},
         {"foreground", on_surface},
@@ -56,8 +54,6 @@ void write_into_terminal(char path_of_json[])
 void write_into_oh_my_posh(char path_of_json[])
 {
 
-    init_logger();
-
     ColorChanges omp_colors[] = {
         {"os", on_surface},
         {"pink", tertiary},
@@ -77,8 +73,6 @@ void write_into_oh_my_posh(char path_of_json[])
 
 void write_theme()
 {
-
-    init_logger();
 
     log_debug("write_theme() was called");
 
