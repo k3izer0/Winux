@@ -1,10 +1,10 @@
-#ifndef flat_json_writer_c
-#define flat_json_writer_c
+#ifndef FLAT_JSON_WRITER_H
+#define FLAT_JSON_WRITER_H
 
 #include <stddef.h>
 #include "color_changes.h"
 
-void write_json_into_file(
+void write_json_into_file_flat(
     const char *path_of_application,
     const ColorChanges color_args[],
     size_t size_of_arr,

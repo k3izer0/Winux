@@ -23,5 +23,4 @@ extern const char *outline_variant;
 
 void retrieve_colors(void);
 
-
 #endif

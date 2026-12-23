@@ -1,7 +1,8 @@
 #ifndef COLOR_CHANGES_H
 #define COLOR_CHANGES_H
 
-typedef struct {
+typedef struct
+{
     const char *key;
     const char *value;
 } ColorChanges;
