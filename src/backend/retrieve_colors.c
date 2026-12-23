@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include "cJSON.h"
+#include <string.h>
 #include "run_matugen.h"
 #include "wallpaper_reader.h"
 #include "init_logger.h"
@@ -15,25 +16,25 @@
         "color")                                                         \
         ->valuestring
 
-const char *background;
-const char *surface;
-const char *surface_container;
+char background[16];
+char surface[16];
+char surface_container[16];
 
-const char *on_surface;
-const char *on_surface_variant;
+char on_surface[16];
+char on_surface_variant[16];
 
-const char *primary;
-const char *on_primary;
-const char *primary_container;
-const char *on_primary_container;
+char primary[16];
+char on_primary[16];
+char primary_container[16];
+char on_primary_container[16];
 
-const char *secondary;
-const char *tertiary;
+char secondary[16];
+char tertiary[16];
 
-const char *error;
+char error[16];
 
-const char *outline;
-const char *outline_variant;
+char outline[16];
+char outline_variant[16];
 
 void retrieve_colors()
 {
@@ -88,27 +89,36 @@ void retrieve_colors()
 
     cJSON *root = cJSON_Parse(buffer);
 
+    if (root == NULL)
+    {
+        log_error("cJSON object 'root' points to NULL");
+        cJSON_Delete(root);
+        free(buffer);
+        exit(1);
+    }
+
     log_info("Getting colors from color.json");
 
-    background = GET_COLOR("background");
-    surface = GET_COLOR("surface");
-    surface_container = GET_COLOR("surface_container");
+    strcpy(background, GET_COLOR("background"));
+    strcpy(surface, GET_COLOR("surface"));
+    strcpy(surface_container, GET_COLOR("surface_container"));
 
-    on_surface = GET_COLOR("on_surface");
-    on_surface_variant = GET_COLOR("on_surface_variant");
+    strcpy(on_surface, GET_COLOR("on_surface"));
+    strcpy(on_surface_variant, GET_COLOR("on_surface_variant"));
 
-    primary = GET_COLOR("primary");
-    on_primary = GET_COLOR("on_primary");
-    primary_container = GET_COLOR("primary_container");
-    on_primary_container = GET_COLOR("on_primary_container");
+    strcpy(primary, GET_COLOR("primary"));
+    strcpy(on_primary, GET_COLOR("on_primary"));
+    strcpy(primary_container, GET_COLOR("primary_container"));
+    strcpy(on_primary_container, GET_COLOR("on_primary_container"));
 
-    secondary = GET_COLOR("secondary");
-    tertiary = GET_COLOR("tertiary");
+    strcpy(secondary, GET_COLOR("secondary"));
+    strcpy(tertiary, GET_COLOR("tertiary"));
 
-    error = GET_COLOR("error");
+    strcpy(error, GET_COLOR("error"));
 
-    outline = GET_COLOR("outline");
-    outline_variant = GET_COLOR("outline_variant");
+    strcpy(outline, GET_COLOR("outline"));
+    strcpy(outline_variant, GET_COLOR("outline_variant"));
 
     cJSON_Delete(root);
+    free(buffer);
 }

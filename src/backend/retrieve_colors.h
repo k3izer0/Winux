@@ -1,26 +1,25 @@
 #ifndef retrieve_colors_h
 #define retrieve_colors_h
 
-extern const char *background;
-extern const char *surface;
-extern const char *surface_container;
+extern char background[16];
+extern char surface[16];
+extern char surface_container[16];
 
-extern const char *on_surface;
-extern const char *on_surface_variant;
+extern char on_surface[16];
+extern char on_surface_variant[16];
 
-extern const char *primary;
-extern const char *on_primary;
-extern const char *primary_container;
-extern const char *on_primary_container;
+extern char primary[16];
+extern char on_primary[16];
+extern char primary_container[16];
+extern char on_primary_container[16];
 
-extern const char *secondary;
-extern const char *tertiary;
+extern char secondary[16];
+extern char tertiary[16];
 
-extern const char *error;
+extern char error[16];
 
-extern const char *outline;
-extern const char *outline_variant;
-
+extern char outline[16];
+extern char outline_variant[16];
 void retrieve_colors(void);
 
 #endif
