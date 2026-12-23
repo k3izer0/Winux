@@ -119,6 +119,8 @@ void retrieve_colors()
     strcpy(outline, GET_COLOR("outline"));
     strcpy(outline_variant, GET_COLOR("outline_variant"));
 
+    // need proper error handling here later on
+
     cJSON_Delete(root);
     free(buffer);
 }
