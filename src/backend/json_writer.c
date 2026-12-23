@@ -11,6 +11,7 @@ this file changes the json values. It is re-useable, and I can tell it which val
 #include "cJSON.h"
 #include "json_writer.h"
 #include "retrieve_colors.h"
+#include "init_logger.h"
 #define FAIL EOF
 
 void write_json_into_file(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr, const char *obj_name, const char *target_name, const char *name_key)
@@ -19,10 +20,14 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
     if (file == NULL)
     {
+        log_error("Json file could not be opened");
+        log_debug("wrong path_to_file maybe");
         exit(1);
     }
 
     // calc size of the json file
+
+    log_info("calculating size of the json file");
 
     fseek(file, 0, SEEK_END);
     long size_of_json = ftell(file);
@@ -30,18 +35,21 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
     if (size_of_json < 0)
     {
-        // needa debug msg here later
+        log_error("failed to seek to the end of the json file");
+        log_debug("Perhebs an I/O erro or file does not support seeking (less likely)");
         fclose(file);
         exit(1);
     }
 
+    log_info("creating buffer and allocating enough memory");
     // creating bufferr & allocating enough memory & reading to memory
 
     char *buffer = malloc((size_t)size_of_json + 1);
 
     if (buffer == NULL)
     {
-        // needa debug msg here later
+        log_erorr("failed to create buffer");
+        log_debug("Buffer points to NULL");
         fclose(file);
         exit(1);
     }
@@ -49,7 +57,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
     if (verify != (size_t)size_of_json)
     {
-        // needa debug msg here later
+        log_error("failed to allocate enough memory for buffer");
         free(buffer);
         fclose(file);
         exit(1);

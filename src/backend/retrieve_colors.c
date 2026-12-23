@@ -53,12 +53,20 @@ void retrieve_colors()
     if (file < 0)
     {
         log_error("failed to seek to the end of colors.json");
-        log_debug("possible reasons: I/O error, file does not support seeking (less likely)");
+        log_debug("possible reasons: I/O error; File does not support seeking (less likely)");
         fclose(file);
         exit(1);
     }
 
     char *buffer = malloc((size_t)size + 1); // creating buffere and allocating enough memory
+
+    if (buffer == NULL)
+    {
+        log_erorr("failed to create buffer");
+        log_debug("Buffer points to NULL");
+        fclose(file);
+        exit(1);
+    }
     size_t verify = fread(buffer, 1, (size_t)size, file);
 
     if (verify != (size_t)size)
@@ -76,6 +84,8 @@ void retrieve_colors()
     // using cJSON now to get sum colors
 
     cJSON *root = cJSON_Parse(buffer);
+
+    log_info("Getting colors from color.json");
 
     background = GET_COLOR("background");
     surface = GET_COLOR("surface");
