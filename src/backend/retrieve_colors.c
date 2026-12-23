@@ -3,6 +3,7 @@
 #include "cJSON.h"
 #include "run_matugen.h"
 #include "wallpaper_reader.h"
+#include "init_logger.h"
 
 // macro:
 #define GET_COLOR(name)                                                  \
@@ -38,12 +39,21 @@ void retrieve_colors()
 {
     FILE *file = fopen("colors.json", "rb");
 
+    if (file == NULL)
+    {
+        log_error("color.json was not found!");
+        log_debug("perhabs ccolors.json was not created by the programm!");
+        exit(1);
+    }
+
     fseek(file, 0, SEEK_END); // calculating the size fo the colors.json file
     long size = ftell(file);
     rewind(file);
 
     if (file < 0)
     {
+        log_error("failed to seek to the end of colors.json");
+        log_debug("possible reasons: I/O error, file does not support seeking (less likely)");
         fclose(file);
         exit(1);
     }
@@ -53,6 +63,7 @@ void retrieve_colors()
 
     if (verify != (size_t)size)
     {
+        log_error("Failed to allocate memory for colors.json (requested %ld bytes)", size + 1);
         fclose(file); // closing the file
         free(buffer); // free buffer
         exit(1);
