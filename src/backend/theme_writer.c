@@ -16,10 +16,10 @@ typedef struct
     const char *rel_path;
 } apps;
 
-char tacky_borders[256];
-char terminal[256];
-char cava[256];
-char oh_my_posh[256];
+char tacky_borders[512];
+char terminal[512];
+char cava[512];
+char oh_my_posh[512];
 
 void write_into_terminal(char path_of_json[])
 {
@@ -55,6 +55,9 @@ void write_into_terminal(char path_of_json[])
 
 void write_into_oh_my_posh(char path_of_json[])
 {
+
+    init_logger();
+
     ColorChanges omp_colors[] = {
         {"os", on_surface},
         {"pink", tertiary},
@@ -74,6 +77,9 @@ void write_into_oh_my_posh(char path_of_json[])
 
 void write_theme()
 {
+
+    init_logger();
+
     const char *home = getenv("USERPROFILE");
     const char *loc_app_data = getenv("LOCALAPPDATA");
     const char *roaming = getenv("APPDATA");
