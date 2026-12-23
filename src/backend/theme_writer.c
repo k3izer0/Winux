@@ -116,21 +116,13 @@ void write_theme()
          "LOCAL",
          "\\Packages\\Microsoft.WindowsTerminal_8wekyb3d8bbwe\\LocalState\\settings.json"}};
 
-    tacky_borders[512];
-    strcpy(tacky_borders, home);
-    strcat(tacky_borders, app_conf[0].rel_path);
+    snprintf(tacky_borders, sizeof(tacky_borders), "%s%s", home, app_conf[0].rel_path);
 
-    terminal[512];
-    strcpy(terminal, loc_app_data);
-    strcat(terminal, app_conf[3].rel_path);
+    snprintf(terminal, sizeof(terminal), "%s%s", loc_app_data, app_conf[3].rel_path);
 
-    cava[512];
-    strcpy(cava, home);
-    strcat(cava, app_conf[1].rel_path);
+    snprintf(cava, sizeof(cava), "%s%s", home, app_conf[1].rel_path);
 
-    oh_my_posh[512];
-    strcpy(oh_my_posh, home);
-    strcat(oh_my_posh, app_conf[2].rel_path);
+    snprintf(oh_my_posh, sizeof(oh_my_posh), "%s%s", home, app_conf[2].rel_path);
 
     log_debug("Tacky Borders path: %s", tacky_borders);
     log_debug("Terminal path: %s", terminal);
