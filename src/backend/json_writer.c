@@ -69,7 +69,8 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
     if (json == NULL)
     {
-        // needa debug msg here later
+        log_error("failed to create cJSON object json");
+        log_debug("cJSON object 'json' points to NULL");
         free(buffer);
         exit(1);
     }
@@ -98,7 +99,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
         if (new_value == NULL)
         {
-            // needa debug msg here later
+            log_error("Failed to create JSON string for color_args[%zu]", i);
             cJSON_Delete(new_value);
             cJSON_Delete(json);
             free(buffer);
@@ -110,7 +111,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
                 color_args[i].key,
                 new_value))
         {
-            // needa debug msg here later
+            log_error("Failed to replace JSON item '%s' in desired_scheme (index %zu)", color_args[i].key, i);
             cJSON_Delete(new_value);
             cJSON_Delete(json);
             free(buffer);
@@ -124,7 +125,8 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
     if (json_updated == NULL)
     {
-        // needa debug msg here later
+        log_error("Failed to serialize JSON object");
+        log_debug("possible malloc failure");
         cJSON_Delete(json);
         free(buffer);
         exit(1);
@@ -134,7 +136,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
     if (output == NULL)
     {
-        // needa debug msg here later
+        log_error("Failed to open output file '%s': %s", path_of_application, strerror(errno));
         cJSON_Delete(json);
         free(buffer);
         exit(1);
@@ -142,7 +144,7 @@ void write_json_into_file(const char *path_of_application, const ColorChanges co
 
     if (fputs(json_updated, output) == FAIL)
     {
-        // needa debug msg here later
+        log_error("Failed to write updated JSON to '%s': %s", path_of_application, strerror(errno));
         fclose(output);
         free(json_updated);
         cJSON_Delete(json);
