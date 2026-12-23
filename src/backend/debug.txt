@@ -1,3 +1,8 @@
 In case the program doesen't work as intended or doesen't work at all or crashes, 
 you can read the errors here. The error handling will be pretty bad at first probably, 
 but I'll improve it as time goes by
+
+2026-12-23 10:20:54 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:20:54 DEBUG flat_json_writer.c:27: wrong path_to_file maybe
+2026-12-23 10:21:06 ERROR flat_json_writer.c:26: Json file could not be opened
+2026-12-23 10:21:06 DEBUG flat_json_writer.c:27: wrong path_to_file maybe

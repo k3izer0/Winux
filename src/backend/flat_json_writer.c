@@ -11,17 +11,22 @@ this file changes the json values. It is re-useable, and I can tell it which val
 #include "cJSON.h"
 #include "json_writer.h"
 #include "retrieve_colors.h"
+#include "init_logger.h"
 #define FAIL EOF
 
 void write_json_into_file_flat(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr, const char *target_name)
 {
+
+    init_logger();
+
     FILE *file = fopen(path_of_application, "rb");
 
     if (file == NULL)
     {
+        log_error("Json file could not be opened");
+        log_debug("wrong path_to_file maybe");
         exit(1);
     }
-
     // calc size of the json file
 
     fseek(file, 0, SEEK_END);
@@ -30,7 +35,8 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
 
     if (size_of_json < 0)
     {
-        // needa debug msg here later
+        log_error("failed to seek to the end of the json file");
+        log_debug("Perhebs an I/O erro or file does not support seeking (less likely)");
         fclose(file);
         exit(1);
     }
@@ -41,7 +47,8 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
 
     if (buffer == NULL)
     {
-        // needa debug msg here later
+        log_error("failed to create buffer");
+        log_debug("Buffer points to NULL");
         fclose(file);
         exit(1);
     }
@@ -49,7 +56,7 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
 
     if (verify != (size_t)size_of_json)
     {
-        // needa debug msg here later
+        log_error("failed to allocate enough memory for buffer");
         free(buffer);
         fclose(file);
         exit(1);
@@ -62,7 +69,8 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
 
     if (json == NULL)
     {
-        // needa debug msg here later
+        log_error("failed to create cJSON object json");
+        log_debug("cJSON object 'json' points to NULL");
         free(buffer);
         exit(1);
     }
@@ -73,7 +81,7 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
 
         if (new_value == NULL)
         {
-            // needa debug msg here later
+            log_error("Failed to create JSON string for color_args[%zu]", i);
             cJSON_Delete(new_value);
             cJSON_Delete(json);
             free(buffer);
@@ -85,7 +93,7 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
                 color_args[i].key,
                 new_value))
         {
-            // needa debug msg here later
+            log_error("Failed to replace JSON item '%s' in desired_scheme (index %zu)", color_args[i].key, i);
             cJSON_Delete(new_value);
             cJSON_Delete(json);
             free(buffer);
@@ -99,7 +107,8 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
 
     if (json_updated == NULL)
     {
-        // needa debug msg here later
+        log_error("Failed to serialize JSON object");
+        log_debug("possible malloc failure");
         cJSON_Delete(json);
         free(buffer);
         exit(1);
@@ -109,7 +118,7 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
 
     if (output == NULL)
     {
-        // needa debug msg here later
+        log_error("Failed to open output file '%s': %s", path_of_application, strerror(errno));
         cJSON_Delete(json);
         free(buffer);
         exit(1);
@@ -117,7 +126,7 @@ void write_json_into_file_flat(const char *path_of_application, const ColorChang
 
     if (fputs(json_updated, output) == FAIL)
     {
-        // needa debug msg here later
+        log_error("Failed to write updated JSON to '%s': %s", path_of_application, strerror(errno));
         fclose(output);
         free(json_updated);
         cJSON_Delete(json);

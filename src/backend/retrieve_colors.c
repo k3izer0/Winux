@@ -37,6 +37,9 @@ const char *outline_variant;
 
 void retrieve_colors()
 {
+
+    init_logger();
+
     FILE *file = fopen("colors.json", "rb");
 
     if (file == NULL)
@@ -62,7 +65,7 @@ void retrieve_colors()
 
     if (buffer == NULL)
     {
-        log_erorr("failed to create buffer");
+        log_error("failed to create buffer");
         log_debug("Buffer points to NULL");
         fclose(file);
         exit(1);

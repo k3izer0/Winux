@@ -7,6 +7,7 @@
 #include "json_writer.h"
 #include "flat_json_writer.h"
 #include "color_changes.h"
+#include "init_logger.h"
 
 typedef struct
 {
@@ -22,6 +23,9 @@ char oh_my_posh[256];
 
 void write_into_terminal(char path_of_json[])
 {
+
+    init_logger();
+
     ColorChanges terminal_colors[] = {
         {"background", background},
         {"foreground", on_surface},
@@ -74,6 +78,24 @@ void write_theme()
     const char *loc_app_data = getenv("LOCALAPPDATA");
     const char *roaming = getenv("APPDATA");
 
+    if (home == NULL)
+    {
+        log_error("USERPROFILE environment variable is not set");
+        return;
+    }
+
+    if (loc_app_data == NULL)
+    {
+        log_error("LOCALAPPDATA environment variable is not set");
+        return;
+    }
+
+    if (roaming == NULL)
+    {
+        log_error("APPDATA environment variable is not set");
+        return;
+    }
+
     apps app_conf[] = {
         {"Tacky Borders",
          "HOME",
@@ -88,19 +110,24 @@ void write_theme()
          "LOCAL",
          "\\Packages\\Microsoft.WindowsTerminal_8wekyb3d8bbwe\\LocalState\\settings.json"}};
 
-    tacky_borders[256];
+    tacky_borders[512];
     strcpy(tacky_borders, home);
     strcat(tacky_borders, app_conf[0].rel_path);
 
-    terminal[256];
+    terminal[512];
     strcpy(terminal, loc_app_data);
     strcat(terminal, app_conf[3].rel_path);
 
-    cava[256];
+    cava[512];
     strcpy(cava, home);
     strcat(cava, app_conf[1].rel_path);
 
-    oh_my_posh[256];
+    oh_my_posh[512];
     strcpy(oh_my_posh, home);
     strcat(oh_my_posh, app_conf[2].rel_path);
+
+    log_debug("Tacky Borders path: %s", tacky_borders);
+    log_debug("Terminal path: %s", terminal);
+    log_debug("Cava path: %s", cava);
+    log_debug("Oh My Posh path: %s", oh_my_posh);
 }
