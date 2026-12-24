@@ -1,0 +1,301 @@
+2026-12-23 14:55:39,534 - aqt.helper - DEBUG - helper 7944 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:55:39,759 - aqt.helper - DEBUG - helper 7944 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:55:39,988 - aqt.helper - DEBUG - helper 7944 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:55:40,227 - aqt.helper - DEBUG - helper 7944 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:55:40,454 - aqt.helper - DEBUG - helper 7944 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:55:40,674 - aqt.main - ERROR - installer 7944 Failed to download checksum for the file 'Updates.xml' from mirrors '['https://download.qt.io']
+==============================Suggested follow-up:==============================
+* Check your internet connection
+* Consider modifying `requests.max_retries_to_retrieve_hash` in settings.ini
+* Consider modifying `mirrors.trusted_mirrors` in settings.ini (see https://aqtinstall.readthedocs.io/en/stable/configuration.html#configuration)
+* Please use 'aqt list-qt windows desktop' to show versions of Qt available.
+2026-12-23 14:56:34,997 - aqt.helper - DEBUG - helper 25552 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:35,239 - aqt.helper - DEBUG - helper 25552 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:35,459 - aqt.helper - DEBUG - helper 25552 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:35,668 - aqt.helper - DEBUG - helper 25552 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:35,877 - aqt.helper - DEBUG - helper 25552 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:36,109 - aqt.main - ERROR - installer 25552 Failed to download checksum for the file 'Updates.xml' from mirrors '['https://download.qt.io']
+==============================Suggested follow-up:==============================
+* Check your internet connection
+* Consider modifying `requests.max_retries_to_retrieve_hash` in settings.ini
+* Consider modifying `mirrors.trusted_mirrors` in settings.ini (see https://aqtinstall.readthedocs.io/en/stable/configuration.html#configuration)
+* Please use 'aqt list-qt windows desktop' to show versions of Qt available.
+2026-12-23 14:56:41,684 - aqt.main - INFO - installer 18764 aqtinstall(aqt) v3.3.0 on Python 3.14.8 [CPython MSC v.1944 64 bit (AMD64)]
+2026-12-23 14:56:41,685 - aqt.helper - DEBUG - helper 18764 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:41,940 - aqt.helper - DEBUG - helper 18764 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:42,156 - aqt.helper - DEBUG - helper 18764 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:42,373 - aqt.helper - DEBUG - helper 18764 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:42,593 - aqt.helper - DEBUG - helper 18764 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml.sha256
+2026-12-23 14:56:42,805 - aqt.archives - WARNING - archives 18764 Failed to download checksum for the file 'online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130/Updates.xml'. This may happen on unofficial mirrors.
+2026-12-23 14:56:43,017 - aqt.main - ERROR - installer 18764 Failed to locate XML data for Qt version '6.13.0'.
+==============================Suggested follow-up:==============================
+* Please use 'aqt list-qt windows desktop' to show versions available.
+2026-12-23 14:57:46,267 - aqt.main - INFO - installer 21500 aqtinstall(aqt) v3.3.1.dev80 on Python 3.14.8 [CPython MSC v.1944 64 bit (AMD64)]
+2026-12-23 14:57:46,268 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/Updates.xml.sha256
+2026-12-23 14:57:46,728 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:46,950 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:47,161 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:47,392 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:47,599 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:47,815 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:48,049 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:48,283 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:48,513 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:48,735 - aqt.helper - DEBUG - helper 21500 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:57:48,983 - aqt.main - ERROR - installer 21500 The packages ['qtdeclarative'] were not found while parsing XML of package information!
+==============================Suggested follow-up:==============================
+* Please use 'aqt list-qt windows desktop --modules 6.13.0 <arch>' to show modules available.
+2026-12-23 14:59:22,986 - aqt.helper - DEBUG - helper 16832 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/Updates.xml.sha256
+2026-12-23 14:59:23,527 - aqt.helper - DEBUG - helper 16832 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_llvm_mingw/Updates.xml.sha256
+2026-12-23 14:59:24,015 - aqt.helper - DEBUG - helper 16832 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_msvc2022_64/Updates.xml.sha256
+2026-12-23 14:59:24,527 - aqt.helper - DEBUG - helper 16832 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_msvc2022_arm64_cross_compiled/Updates.xml.sha256
+2026-12-23 14:59:27,771 - aqt.main - INFO - installer 18960 aqtinstall(aqt) v3.3.1.dev80 on Python 3.14.8 [CPython MSC v.1944 64 bit (AMD64)]
+2026-12-23 14:59:27,771 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/Updates.xml.sha256
+2026-12-23 14:59:28,298 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:28,554 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:28,769 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:28,993 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:29,211 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:29,425 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:29,646 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:29,874 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:30,108 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:30,330 - aqt.helper - DEBUG - helper 18960 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:30,557 - aqt.main - ERROR - installer 18960 The packages ['qtdeclarative'] were not found while parsing XML of package information!
+==============================Suggested follow-up:==============================
+* Please use 'aqt list-qt windows desktop --modules 6.13.0 <arch>' to show modules available.
+2026-12-23 14:59:54,448 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/Updates.xml.sha256
+2026-12-23 14:59:54,912 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:55,142 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:55,364 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:55,614 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:55,836 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:56,054 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:56,265 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:56,479 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:56,693 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 14:59:56,901 - aqt.helper - DEBUG - helper 14588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:01,509 - aqt.main - INFO - installer 11256 aqtinstall(aqt) v3.3.1.dev80 on Python 3.14.8 [CPython MSC v.1944 64 bit (AMD64)]
+2026-12-23 15:00:01,509 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/Updates.xml.sha256
+2026-12-23 15:00:02,066 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:02,300 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:02,533 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:02,748 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:02,962 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:03,180 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:03,421 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:03,654 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:03,876 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:04,098 - aqt.helper - DEBUG - helper 11256 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6130/mingw/Updates.xml.sha256
+2026-12-23 15:00:04,712 - aqt.helper - DEBUG - helper 24792 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-12-23 15:00:04,720 - aqt.helper - DEBUG - helper 24644 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtdeclarative-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-12-23 15:00:04,720 - aqt.helper - DEBUG - helper 20808 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtsvg-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-12-23 15:00:04,721 - aqt.helper - DEBUG - helper 16588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtdoc-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-12-23 15:00:04,948 - aqt.helper - INFO - helper 20808 Downloading qtsvg...
+2026-12-23 15:00:04,948 - aqt.installer - DEBUG - installer 20808 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtsvg-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:04,954 - aqt.helper - INFO - helper 16588 Downloading qtdoc...
+2026-12-23 15:00:04,954 - aqt.installer - DEBUG - installer 16588 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtdoc-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:04,961 - aqt.helper - INFO - helper 24644 Downloading qtdeclarative...
+2026-12-23 15:00:04,961 - aqt.installer - DEBUG - installer 24644 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtdeclarative-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:04,963 - aqt.helper - INFO - helper 24792 Downloading qtbase...
+2026-12-23 15:00:04,963 - aqt.installer - DEBUG - installer 24792 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:05,174 - aqt.helper - DEBUG - helper 20808 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtsvg-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:05,174 - aqt.helper - INFO - helper 16588 Redirected: ftp.fau.de
+2026-12-23 15:00:05,174 - aqt.helper - INFO - helper 20808 Redirected: ftp.fau.de
+2026-12-23 15:00:05,178 - aqt.helper - DEBUG - helper 24792 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:05,178 - aqt.helper - DEBUG - helper 24644 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qtdeclarative-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:05,178 - aqt.helper - INFO - helper 24792 Redirected: ftp.fau.de
+2026-12-23 15:00:05,178 - aqt.helper - INFO - helper 24644 Redirected: ftp.fau.de
+2026-12-23 15:00:05,625 - aqt.installer - INFO - installer 20808 Finished installation of qtsvg-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 0.90720070
+2026-12-23 15:00:05,637 - aqt.helper - DEBUG - helper 20808 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-12-23 15:00:05,917 - aqt.helper - INFO - helper 20808 Downloading qttools...
+2026-12-23 15:00:05,918 - aqt.installer - DEBUG - installer 20808 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:06,082 - aqt.installer - INFO - installer 16588 Finished installation of qtdoc-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 1.36345660
+2026-12-23 15:00:06,096 - aqt.helper - DEBUG - helper 16588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qttranslations-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-12-23 15:00:06,172 - aqt.helper - DEBUG - helper 20808 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:06,172 - aqt.helper - INFO - helper 20808 Redirected: ftp.fau.de
+2026-12-23 15:00:06,402 - aqt.helper - INFO - helper 16588 Downloading qttranslations...
+2026-12-23 15:00:06,402 - aqt.installer - DEBUG - installer 16588 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qttranslations-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:06,651 - aqt.helper - DEBUG - helper 16588 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029qttranslations-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-12-23 15:00:06,651 - aqt.helper - INFO - helper 16588 Redirected: ftp.fau.de
+2026-12-23 15:00:08,079 - aqt.installer - INFO - installer 16588 Finished installation of qttranslations-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 1.98515060
+2026-12-23 15:00:08,096 - aqt.helper - DEBUG - helper 16588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029x86_64-15.1.0-release-posix-seh-msvcrt-rt_v12-rev0-runtime.7z.sha256
+2026-12-23 15:00:08,388 - aqt.helper - INFO - helper 16588 Downloading x86_64...
+2026-12-23 15:00:08,388 - aqt.installer - DEBUG - installer 16588 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029x86_64-15.1.0-release-posix-seh-msvcrt-rt_v12-rev0-runtime.7z
+2026-12-23 15:00:08,619 - aqt.helper - DEBUG - helper 16588 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029x86_64-15.1.0-release-posix-seh-msvcrt-rt_v12-rev0-runtime.7z
+2026-12-23 15:00:08,619 - aqt.helper - INFO - helper 16588 Redirected: ftp.fau.de
+2026-12-23 15:00:08,986 - aqt.installer - INFO - installer 16588 Finished installation of x86_64-15.1.0-release-posix-seh-msvcrt-rt_v12-rev0-runtime.7z in 0.89222130
+2026-12-23 15:00:08,999 - aqt.helper - DEBUG - helper 16588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029opengl32sw-64-mesa_11_2_2-signed_sha256.7z.sha256
+2026-12-23 15:00:09,241 - aqt.helper - INFO - helper 16588 Downloading opengl32sw...
+2026-12-23 15:00:09,242 - aqt.installer - DEBUG - installer 16588 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029opengl32sw-64-mesa_11_2_2-signed_sha256.7z
+2026-12-23 15:00:09,492 - aqt.helper - DEBUG - helper 16588 Asked to redirect(302) to: https://ftp.fau.de/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6130/qt6_6130_mingw/qt.qt6.6130.win64_mingw/6.13.0-0-202612141029opengl32sw-64-mesa_11_2_2-signed_sha256.7z
+2026-12-23 15:00:09,492 - aqt.helper - INFO - helper 16588 Redirected: ftp.fau.de
+2026-12-23 15:00:10,429 - aqt.installer - INFO - installer 20808 Finished installation of qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 4.79345570
+2026-12-23 15:00:10,759 - aqt.installer - INFO - installer 16588 Finished installation of opengl32sw-64-mesa_11_2_2-signed_sha256.7z in 1.76318480
+2026-12-23 15:00:15,405 - aqt.installer - INFO - installer 24792 Finished installation of qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 10.69491050
+2026-12-23 15:00:27,515 - aqt.installer - INFO - installer 24644 Finished installation of qtdeclarative-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 22.79695220
+2026-12-23 15:00:27,696 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\bin\qmake.exe
+2026-12-23 15:00:27,700 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Concurrent.pc
+2026-12-23 15:00:27,701 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Core.pc
+2026-12-23 15:00:27,702 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6DBus.pc
+2026-12-23 15:00:27,702 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Designer.pc
+2026-12-23 15:00:27,703 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Gui.pc
+2026-12-23 15:00:27,703 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Help.pc
+2026-12-23 15:00:27,704 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsAnimation.pc
+2026-12-23 15:00:27,704 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsFolderListModel.pc
+2026-12-23 15:00:27,705 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsPlatform.pc
+2026-12-23 15:00:27,705 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsQmlModels.pc
+2026-12-23 15:00:27,706 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsSettings.pc
+2026-12-23 15:00:27,706 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsSharedImage.pc
+2026-12-23 15:00:27,707 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsStyleKit.pc
+2026-12-23 15:00:27,707 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsStyleKitImpl.pc
+2026-12-23 15:00:27,708 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsSynchronizer.pc
+2026-12-23 15:00:27,708 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6LabsWavefrontMesh.pc
+2026-12-23 15:00:27,709 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Linguist.pc
+2026-12-23 15:00:27,710 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Network.pc
+2026-12-23 15:00:27,710 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6OpenGL.pc
+2026-12-23 15:00:27,710 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6OpenGLWidgets.pc
+2026-12-23 15:00:27,711 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Platform.pc
+2026-12-23 15:00:27,711 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6PrintSupport.pc
+2026-12-23 15:00:27,712 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Qml.pc
+2026-12-23 15:00:27,712 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlCompiler.pc
+2026-12-23 15:00:27,713 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlCore.pc
+2026-12-23 15:00:27,713 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlDesignSupport.pc
+2026-12-23 15:00:27,714 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlIntegration.pc
+2026-12-23 15:00:27,714 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlLocalStorage.pc
+2026-12-23 15:00:27,715 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlMeta.pc
+2026-12-23 15:00:27,715 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlModels.pc
+2026-12-23 15:00:27,716 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlNetwork.pc
+2026-12-23 15:00:27,716 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlWorkerScript.pc
+2026-12-23 15:00:27,717 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QmlXmlListModel.pc
+2026-12-23 15:00:27,717 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Quick.pc
+2026-12-23 15:00:27,718 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2.pc
+2026-12-23 15:00:27,718 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2Basic.pc
+2026-12-23 15:00:27,719 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2BasicStyleImpl.pc
+2026-12-23 15:00:27,719 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2FluentWinUI3.pc
+2026-12-23 15:00:27,720 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2FluentWinUI3StyleImpl.pc
+2026-12-23 15:00:27,720 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2Fusion.pc
+2026-12-23 15:00:27,721 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2FusionStyleImpl.pc
+2026-12-23 15:00:27,721 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2Imagine.pc
+2026-12-23 15:00:27,722 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2ImagineStyleImpl.pc
+2026-12-23 15:00:27,722 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2Impl.pc
+2026-12-23 15:00:27,723 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2Material.pc
+2026-12-23 15:00:27,723 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2MaterialStyleImpl.pc
+2026-12-23 15:00:27,724 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2Native.pc
+2026-12-23 15:00:27,724 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2Universal.pc
+2026-12-23 15:00:27,725 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2UniversalStyleImpl.pc
+2026-12-23 15:00:27,725 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2Windows.pc
+2026-12-23 15:00:27,725 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickControls2WindowsStyleImpl.pc
+2026-12-23 15:00:27,726 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickDialogs2.pc
+2026-12-23 15:00:27,726 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickDialogs2QuickImpl.pc
+2026-12-23 15:00:27,727 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickDialogs2Utils.pc
+2026-12-23 15:00:27,727 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickEffects.pc
+2026-12-23 15:00:27,728 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickLayouts.pc
+2026-12-23 15:00:27,728 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickNativeStyle.pc
+2026-12-23 15:00:27,729 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickParticles.pc
+2026-12-23 15:00:27,729 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickShapes.pc
+2026-12-23 15:00:27,730 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickShapesDesignHelpers.pc
+2026-12-23 15:00:27,730 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickTemplates2.pc
+2026-12-23 15:00:27,731 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickTest.pc
+2026-12-23 15:00:27,731 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickVectorImage.pc
+2026-12-23 15:00:27,732 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickVectorImageHelpers.pc
+2026-12-23 15:00:27,732 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6QuickWidgets.pc
+2026-12-23 15:00:27,733 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Sql.pc
+2026-12-23 15:00:27,733 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Svg.pc
+2026-12-23 15:00:27,734 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6SvgWidgets.pc
+2026-12-23 15:00:27,734 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Test.pc
+2026-12-23 15:00:27,735 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6UiPlugin.pc
+2026-12-23 15:00:27,735 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6UiTools.pc
+2026-12-23 15:00:27,736 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Widgets.pc
+2026-12-23 15:00:27,736 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\pkgconfig\Qt6Xml.pc
+2026-12-23 15:00:27,737 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Concurrent.prl
+2026-12-23 15:00:27,738 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Core.prl
+2026-12-23 15:00:27,738 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6DBus.prl
+2026-12-23 15:00:27,739 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6DebugInstructions.prl
+2026-12-23 15:00:27,739 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Designer.prl
+2026-12-23 15:00:27,740 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6DesignerComponents.prl
+2026-12-23 15:00:27,740 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6DeviceDiscoverySupport.prl
+2026-12-23 15:00:27,741 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6EntryPoint.prl
+2026-12-23 15:00:27,741 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6FbSupport.prl
+2026-12-23 15:00:27,742 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Gui.prl
+2026-12-23 15:00:27,742 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Help.prl
+2026-12-23 15:00:27,743 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsAnimation.prl
+2026-12-23 15:00:27,743 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsFolderListModel.prl
+2026-12-23 15:00:27,744 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsPlatform.prl
+2026-12-23 15:00:27,744 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsQmlModels.prl
+2026-12-23 15:00:27,744 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsSettings.prl
+2026-12-23 15:00:27,745 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsSharedImage.prl
+2026-12-23 15:00:27,745 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsStyleKit.prl
+2026-12-23 15:00:27,746 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsStyleKitImpl.prl
+2026-12-23 15:00:27,746 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsSynchronizer.prl
+2026-12-23 15:00:27,747 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6LabsWavefrontMesh.prl
+2026-12-23 15:00:27,747 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Network.prl
+2026-12-23 15:00:27,748 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6OpenGL.prl
+2026-12-23 15:00:27,748 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6OpenGLWidgets.prl
+2026-12-23 15:00:27,749 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6PacketProtocol.prl
+2026-12-23 15:00:27,749 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6PrintSupport.prl
+2026-12-23 15:00:27,750 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Qml.prl
+2026-12-23 15:00:27,750 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlAssetDownloader.prl
+2026-12-23 15:00:27,751 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlCompiler.prl
+2026-12-23 15:00:27,751 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlCore.prl
+2026-12-23 15:00:27,752 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlDebug.prl
+2026-12-23 15:00:27,752 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlDesignSupport.prl
+2026-12-23 15:00:27,753 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlDom.prl
+2026-12-23 15:00:27,753 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlDomPathParser.prl
+2026-12-23 15:00:27,754 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlFormat.prl
+2026-12-23 15:00:27,754 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlLint.prl
+2026-12-23 15:00:27,755 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlLocalStorage.prl
+2026-12-23 15:00:27,755 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlLS.prl
+2026-12-23 15:00:27,756 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlMeta.prl
+2026-12-23 15:00:27,756 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlModels.prl
+2026-12-23 15:00:27,757 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlNetwork.prl
+2026-12-23 15:00:27,758 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlPreview.prl
+2026-12-23 15:00:27,758 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Qmltc.prl
+2026-12-23 15:00:27,758 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlToolingSettings.prl
+2026-12-23 15:00:27,759 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlTypeRegistrar.prl
+2026-12-23 15:00:27,759 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlWorkerScript.prl
+2026-12-23 15:00:27,760 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QmlXmlListModel.prl
+2026-12-23 15:00:27,760 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Quick.prl
+2026-12-23 15:00:27,761 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2.prl
+2026-12-23 15:00:27,761 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2Basic.prl
+2026-12-23 15:00:27,762 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2BasicStyleImpl.prl
+2026-12-23 15:00:27,762 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2FluentWinUI3.prl
+2026-12-23 15:00:27,763 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2FluentWinUI3StyleImpl.prl
+2026-12-23 15:00:27,763 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2Fusion.prl
+2026-12-23 15:00:27,764 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2FusionStyleImpl.prl
+2026-12-23 15:00:27,764 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2Imagine.prl
+2026-12-23 15:00:27,765 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2ImagineStyleImpl.prl
+2026-12-23 15:00:27,765 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2Impl.prl
+2026-12-23 15:00:27,766 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2Material.prl
+2026-12-23 15:00:27,766 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2MaterialStyleImpl.prl
+2026-12-23 15:00:27,767 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2Native.prl
+2026-12-23 15:00:27,767 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2Universal.prl
+2026-12-23 15:00:27,768 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2UniversalStyleImpl.prl
+2026-12-23 15:00:27,768 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2Windows.prl
+2026-12-23 15:00:27,769 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControls2WindowsStyleImpl.prl
+2026-12-23 15:00:27,769 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickControlsTestUtils.prl
+2026-12-23 15:00:27,770 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickDialogs2.prl
+2026-12-23 15:00:27,770 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickDialogs2QuickImpl.prl
+2026-12-23 15:00:27,771 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickDialogs2Utils.prl
+2026-12-23 15:00:27,771 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickEffects.prl
+2026-12-23 15:00:27,772 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickLayouts.prl
+2026-12-23 15:00:27,772 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickNativeStyle.prl
+2026-12-23 15:00:27,773 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickParticles.prl
+2026-12-23 15:00:27,773 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickShapes.prl
+2026-12-23 15:00:27,773 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickShapesDesignHelpers.prl
+2026-12-23 15:00:27,774 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickTemplates2.prl
+2026-12-23 15:00:27,774 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickTest.prl
+2026-12-23 15:00:27,775 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickTestUtils.prl
+2026-12-23 15:00:27,775 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickVectorImage.prl
+2026-12-23 15:00:27,776 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickVectorImageGenerator.prl
+2026-12-23 15:00:27,777 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickVectorImageHelpers.prl
+2026-12-23 15:00:27,777 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6QuickWidgets.prl
+2026-12-23 15:00:27,777 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Sql.prl
+2026-12-23 15:00:27,778 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Svg.prl
+2026-12-23 15:00:27,778 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6SvgWidgets.prl
+2026-12-23 15:00:27,779 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Test.prl
+2026-12-23 15:00:27,779 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6UiTools.prl
+2026-12-23 15:00:27,780 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Widgets.prl
+2026-12-23 15:00:27,780 - aqt.updater - INFO - updater 11256 Patching C:\Qt\6.13.0\mingw_64\lib\Qt6Xml.prl
+2026-12-23 15:00:27,781 - aqt.main - INFO - installer 11256 Finished installation
+2026-12-23 15:00:27,781 - aqt.main - INFO - installer 11256 Time elapsed: 26.27231800 second

@@ -330,3 +330,399 @@ but I'll improve it as time goes by
 2026-12-23 13:36:02 INFO  json_writer.c:47: creating buffer and allocating enough memory
 2026-12-23 13:36:02 INFO  json_writer.c:47: creating buffer and allocating enough memory
 2026-12-23 13:36:02 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:02:41 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:02:41 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:02:41 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:02:41 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:02:41 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:02:41 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:02:41 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:02:41 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:02:41 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:02:41 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:02:41 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:02:41 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:02:41 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:02:41 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:02:41 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:02:41 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:02:41 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:02:41 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:02:41 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:02:41 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:02:41 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:02:41 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:02:58 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:02:58 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:02:58 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:02:58 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:02:58 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:02:58 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:02:58 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:02:58 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:02:58 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:02:58 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:02:58 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:02:58 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:02:58 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:02:58 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:02:58 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:02:58 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:02:58 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:02:58 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:02:58 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:02:58 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:02:58 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:02:58 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:03:12 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:03:12 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:03:12 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:03:12 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:03:12 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:03:12 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:03:12 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:03:12 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:03:12 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:03:12 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:03:12 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:03:12 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:03:12 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:03:12 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:03:12 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:03:12 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:03:12 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:03:12 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:03:12 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:03:12 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:03:12 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:03:12 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:03:34 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:03:34 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:03:34 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:03:34 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:03:34 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:03:34 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:03:34 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:03:34 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:03:34 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:03:34 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:03:34 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:03:34 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:03:34 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:03:34 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:03:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:03:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:03:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:03:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:03:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:03:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:03:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:03:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:05 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:04:05 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:04:05 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:04:05 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:04:05 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:04:05 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:04:05 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:04:05 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:04:05 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:04:05 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:04:05 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:04:05 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:04:05 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:04:05 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:04:05 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:05 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:05 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:05 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:05 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:05 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:05 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:05 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:22 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:04:22 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:04:22 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:04:22 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:04:22 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:04:22 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:04:22 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:04:22 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:04:22 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:04:22 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:04:22 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:04:22 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:04:22 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:04:22 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:04:22 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:22 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:22 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:22 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:22 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:22 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:22 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:22 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:34 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:04:34 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:04:34 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:04:34 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:04:34 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:04:34 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:04:34 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:04:34 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:04:34 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:04:34 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:04:34 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:04:34 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:04:34 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:04:34 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:04:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:04:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:04:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:05:06 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:05:06 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:05:06 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:05:06 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:05:06 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:05:06 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:05:06 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:05:06 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:05:06 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:05:06 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:05:06 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:05:06 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:05:06 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:05:06 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:05:06 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:05:06 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:05:06 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:05:06 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:05:06 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:05:06 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:05:06 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:05:06 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:07:32 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:07:32 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:07:32 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:07:32 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:07:32 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:07:32 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:07:32 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:07:32 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:07:32 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:07:32 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:07:32 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:07:32 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:07:32 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:07:32 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:07:32 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:07:32 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:07:32 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:07:32 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:07:32 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:07:32 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:07:32 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:07:32 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:13 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:10:13 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:10:13 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:10:13 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:10:13 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:10:13 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:10:13 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:10:13 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:10:13 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:10:13 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:10:13 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:10:13 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:10:13 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:10:13 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:10:13 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:13 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:13 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:13 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:13 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:13 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:13 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:13 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:27 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:10:27 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:10:27 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:10:27 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:10:27 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:10:27 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:10:27 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:10:27 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:10:27 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:10:27 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:10:27 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:10:27 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:10:27 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:10:27 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:10:27 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:27 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:27 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:27 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:27 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:27 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:27 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:27 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:47 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:10:47 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:10:47 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:10:47 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:10:47 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:10:47 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:10:47 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:10:47 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:10:47 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:10:47 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:10:47 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:10:47 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:10:47 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:10:47 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:10:47 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:47 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:47 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:47 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:10:47 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:47 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:47 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:10:47 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:50:54 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:50:54 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 14:50:54 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:50:54 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 14:50:54 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:50:54 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 14:50:54 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:50:54 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 14:50:54 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:50:54 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 14:50:54 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:50:54 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 14:50:54 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:50:54 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 14:50:54 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:50:54 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:50:54 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:50:54 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 14:50:54 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:50:54 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:50:54 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 14:50:54 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:46:53 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 21:46:53 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 21:46:53 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 21:46:53 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 21:46:53 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 21:46:53 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 21:46:53 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 21:46:53 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 21:46:53 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 21:46:53 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 21:46:53 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 21:46:53 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 21:46:53 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 21:46:53 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 21:46:53 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:46:53 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:46:53 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:46:53 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:46:53 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:46:53 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:46:53 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:46:53 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:54:44 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 21:54:44 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 21:54:44 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 21:54:44 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 21:54:44 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 21:54:44 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 21:54:44 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 21:54:44 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 21:54:44 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 21:54:44 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 21:54:44 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 21:54:44 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 21:54:44 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 21:54:44 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 21:54:44 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:54:44 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:54:44 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:54:44 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:54:44 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:54:44 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:54:44 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:54:44 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:56:34 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 21:56:34 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 21:56:34 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 21:56:34 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 21:56:34 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 21:56:34 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 21:56:34 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 21:56:34 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 21:56:34 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 21:56:34 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 21:56:34 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 21:56:34 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 21:56:34 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 21:56:34 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 21:56:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:56:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:56:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:56:34 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:56:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:56:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:56:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:56:34 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:59:26 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 21:59:26 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 21:59:26 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 21:59:26 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 21:59:26 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 21:59:26 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 21:59:26 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 21:59:26 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 21:59:26 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 21:59:26 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 21:59:26 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 21:59:26 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 21:59:26 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 21:59:26 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 21:59:26 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:59:26 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:59:26 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:59:26 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 21:59:26 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:59:26 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:59:26 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 21:59:26 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 22:05:02 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 22:05:02 INFO  retrieve_colors.c:100: Getting colors from color.json
+2026-12-23 22:05:02 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 22:05:02 DEBUG theme_writer.c:77: write_theme() was called
+2026-12-23 22:05:02 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 22:05:02 DEBUG theme_writer.c:123: Finished constructing paths
+2026-12-23 22:05:02 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 22:05:02 DEBUG theme_writer.c:125: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-23 22:05:02 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 22:05:02 DEBUG theme_writer.c:126: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-23 22:05:02 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 22:05:02 DEBUG theme_writer.c:127: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-23 22:05:02 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 22:05:02 DEBUG theme_writer.c:128: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-23 22:05:02 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 22:05:02 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 22:05:02 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 22:05:02 INFO  json_writer.c:33: calculating size of the json file
+2026-12-23 22:05:02 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 22:05:02 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 22:05:02 INFO  json_writer.c:47: creating buffer and allocating enough memory
+2026-12-23 22:05:02 INFO  json_writer.c:47: creating buffer and allocating enough memory
