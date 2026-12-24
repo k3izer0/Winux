@@ -5,7 +5,7 @@
 #include "yaml_writer_shared_lib.h"
 #include <yaml-cpp/yaml.h>
 
-void yaml_mutator(const char path, winuxColors color_args[], unsigned int size_of_winux_arr) 
+void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size_of_winux_arr) 
 {
 
     std::string buffer;
@@ -14,11 +14,18 @@ void yaml_mutator(const char path, winuxColors color_args[], unsigned int size_o
 
     YAML::Node yaml_config_file = YAML::LoadFile(path);
 
+    YAML::Node current_node = yaml_config_file;
+
+    int check_if_stream_has_ended;
+
     for (int i = 0; i < size_of_winux_arr; i++) {
         
-        std::stringstream ss (color_args[i]->path);
+        std::stringstream ss (color_args[i].path);
+
         while (std::getline(ss,buffer,'.')) {
-            
+
+        current_node = current_node[buffer];
+
         }
     }
 
