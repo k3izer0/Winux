@@ -7,7 +7,7 @@ extern "C" {
 
 typedef struct {
  
- const char *key;
+ const char *path;
  const char *value;
 
 }winuxColors;
