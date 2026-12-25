@@ -39,6 +39,7 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
         if(check_if_stream_has_ended == EOF) {
             if(!current_node[buffer].IsDefined()) {
                 //needa debug message here later on
+                //might remove this check , depends on what I will use this mutator for.
                 return;
             }
             current_node[buffer] = color_args[i].value;
@@ -53,5 +54,7 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
         current_node = current_node[buffer];
         }
     }
+
+    std::ofstream final_output_of_yaml_file(path);
 
 }
