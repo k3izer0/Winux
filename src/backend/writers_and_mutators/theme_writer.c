@@ -72,7 +72,7 @@ void write_into_oh_my_posh(char path_of_json[])
         "palette");
 }
 
-void write_into_tacky_borders()
+void write_into_tacky_borders(char path_of_tacky[])
 {
     winuxColors tacky_color[] = {
         {"global.active_color.colors.0", primary},
@@ -80,7 +80,7 @@ void write_into_tacky_borders()
 
     int size = sizeof(tacky_color) / sizeof(tacky_color[0]);
 
-    yaml_mutator(tacky_borders, tacky_color, size);
+    yaml_mutator(path_of_tacky, tacky_color, size);
 }
 
 void write_theme()
