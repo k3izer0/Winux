@@ -20,7 +20,7 @@ int main(void)
 
     write_into_oh_my_posh(oh_my_posh);
     write_into_terminal(terminal);
-    write_into_tacky_borders();
+    write_into_tacky_borders(tacky_borders);
 
     return 0;
 }

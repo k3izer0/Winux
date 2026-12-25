@@ -272,4 +272,11 @@ CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj: \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/indirect_array.h \
  C:/vcpkg/installed/x64-mingw-dynamic/include/yaml-cpp/node/detail/impl.h \
  C:/vcpkg/installed/x64-mingw-dynamic/include/yaml-cpp/node/parse.h \
- C:/vcpkg/installed/x64-mingw-dynamic/include/yaml-cpp/node/emit.h
+ C:/vcpkg/installed/x64-mingw-dynamic/include/yaml-cpp/node/emit.h \
+ C:/Development/Winux/src/backend/debugging/log.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdarg.h \
+ C:/msys64/ucrt64/include/stdarg.h \
+ C:/msys64/ucrt64/include/_mingw_stdarg.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdbool.h \
+ C:/Development/Winux/src/backend/debugging/init_logger.h \
+ C:/Development/Winux/src/backend/debugging/log.h

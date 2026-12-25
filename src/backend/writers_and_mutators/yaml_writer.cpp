@@ -4,9 +4,15 @@
 #include <string>
 #include "yaml_writer_shared_lib.h"
 #include <yaml-cpp/yaml.h>
+#include "log.h"
+#include "init_logger.h"
 
 void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size_of_winux_arr) 
 {
+
+    init_logger();
+
+    log_info("debugger for C++ yaml mutator was successfully initilized!");
 
     std::string buffer;
 
@@ -20,6 +26,7 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
         
     }
     catch(YAML::Exception) {
+        log_error("could not find the path to the yaml file");
         return;
     }
     
@@ -38,7 +45,7 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
 
         if(check_if_stream_has_ended == EOF) {
             if(!current_node[buffer].IsDefined()) {
-                //needa debug message here later on
+                log_error("the variable 'current_node' is not defined");
                 //might remove this check , depends on what I will use this mutator for.
                 return;
             }
@@ -48,6 +55,7 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
         
         if(!current_node.IsMap()) {
             //needa debug message here later on
+            log_error("current_node is not a map");
             return;
         }
         
