@@ -14,16 +14,23 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
 
     YAML::Node yaml_config_file = YAML::LoadFile(path);
 
-    YAML::Node current_node = yaml_config_file;
-
+    
     int check_if_stream_has_ended;
-
+    
     for (int i = 0; i < size_of_winux_arr; i++) {
+        
+        YAML::Node current_node = yaml_config_file;
         
         std::stringstream ss (color_args[i].path);
 
         while (std::getline(ss,buffer,'.')) {
 
+        check_if_stream_has_ended = ss.peek();
+
+        if(check_if_stream_has_ended == EOF) {
+            current_node[buffer] = color_args[i].value;
+            break;
+        }
         current_node = current_node[buffer];
 
         }

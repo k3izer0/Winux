@@ -17,8 +17,6 @@ this file changes the json values. It is re-useable, and I can tell it which val
 void write_json_into_file_flat(const char *path_of_application, const ColorChanges color_args[], size_t size_of_arr, const char *target_name)
 {
 
-    init_logger();
-
     FILE *file = fopen(path_of_application, "rb");
 
     if (file == NULL)
