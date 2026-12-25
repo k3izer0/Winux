@@ -8,6 +8,7 @@
 #include "flat_json_writer.h"
 #include "color_changes.h"
 #include "init_logger.h"
+#include "yaml_writer_shared_lib.h"
 
 typedef struct
 {
@@ -69,6 +70,17 @@ void write_into_oh_my_posh(char path_of_json[])
         omp_colors,
         sizeof(omp_colors) / sizeof(omp_colors[0]),
         "palette");
+}
+
+void write_into_tacky_borders()
+{
+    winuxColors tacky_color[] = {
+        {"global.active_color.colors.0", primary},
+        {"global.inactive_color.colors.0", surface}};
+
+    int size = sizeof(tacky_color) / sizeof(tacky_color[0]);
+
+    yaml_mutator(tacky_borders, tacky_color, size);
 }
 
 void write_theme()

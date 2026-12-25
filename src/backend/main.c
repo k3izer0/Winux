@@ -3,7 +3,6 @@
 #include "theme_writer.h"
 #include "init_logger.h"
 #include "retrieve_colors.h"
-#include "run_matugen.h"
 #include "wallpaper_reader.h"
 
 int main(void)
@@ -21,6 +20,7 @@ int main(void)
 
     write_into_oh_my_posh(oh_my_posh);
     write_into_terminal(terminal);
+    void write_into_tacky_borders();
 
     return 0;
 }
