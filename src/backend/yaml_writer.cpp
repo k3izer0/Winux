@@ -57,4 +57,6 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
 
     std::ofstream final_output_of_yaml_file(path);
 
+    final_output_of_yaml_file << yaml_config_file;
+
 }
