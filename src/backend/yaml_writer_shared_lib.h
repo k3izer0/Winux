@@ -12,6 +12,7 @@ typedef struct {
 
 }winuxColors;
 
+void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size_of_winux_arr);
 
 #ifdef __cplusplus
 }
