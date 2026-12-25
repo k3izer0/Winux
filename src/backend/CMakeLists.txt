@@ -1,0 +1,41 @@
+
+cmake_minimum_required(VERSION 3.20)
+
+project(Winux LANGUAGES C CXX)
+
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+find_package(yaml-cpp CONFIG REQUIRED)
+
+add_executable(winux
+    orchestrator/main.c
+
+    core/retrieve_colors.c
+    core/run_matugen.c
+    core/wallpaper_reader.c
+
+    debugging/log.c
+    debugging/init_logger.c
+
+    external/cJSON.c
+
+    writers_and_mutators/theme_writer.c
+    writers_and_mutators/json_writer.c
+    writers_and_mutators/flat_json_writer.c
+    writers_and_mutators/ini_writer.c
+    writers_and_mutators/yaml_writer.cpp
+)
+
+target_include_directories(winux PRIVATE
+    core
+    debugging
+    external
+    writers_and_mutators
+)
+
+target_link_libraries(winux PRIVATE yaml-cpp::yaml-cpp)
+

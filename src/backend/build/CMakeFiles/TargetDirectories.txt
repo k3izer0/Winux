@@ -1,0 +1,3 @@
+C:/Development/Winux/src/backend/build/CMakeFiles/winux.dir
+C:/Development/Winux/src/backend/build/CMakeFiles/edit_cache.dir
+C:/Development/Winux/src/backend/build/CMakeFiles/rebuild_cache.dir

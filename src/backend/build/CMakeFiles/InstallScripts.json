@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Development/Winux/src/backend/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,1 @@
+-IC:/Development/Winux/src/backend/core -IC:/Development/Winux/src/backend/debugging -IC:/Development/Winux/src/backend/external -IC:/Development/Winux/src/backend/writers_and_mutators -isystem "C:/vcpkg/installed/x64-mingw-dynamic/include"
