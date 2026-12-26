@@ -75,10 +75,10 @@ void write_into_oh_my_posh(char path_of_json[])
 void write_into_tacky_borders(char path_of_tacky[])
 {
     winuxColors tacky_color[] = {
-        {"global.active_color.colors.0", primary},
-        {"global.active_color.colors.1", primary},
-        {"global.inactive_color.colors.0", surface},
-        {"global.inactive_color.colors.1", surface}};
+        {"global.active_color.colors.0", secondary},
+        {"global.active_color.colors.1", secondary},
+        {"global.inactive_color.colors.0", outline},
+        {"global.inactive_color.colors.1", outline}};
 
     int size = sizeof(tacky_color) / sizeof(tacky_color[0]);
 
