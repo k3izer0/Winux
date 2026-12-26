@@ -7,7 +7,7 @@
 #include "retrieve_colors.h"
 #include "wallpaper_reader.h"
 
-int user_args_cli_handling(itn argc, char **argv)
+int user_args_cli_handling(int argc, char **argv)
 {
     if (argc == 2 && strcmp(argv[1], "--version") == 0)
     {
@@ -17,10 +17,8 @@ int user_args_cli_handling(itn argc, char **argv)
     }
 }
 
-int main()
+void apply_them_tuff_themes()
 {
-
-    init_logger();
 
     wchar_t wallpaper_path[MAX_PATH];
 
@@ -33,6 +31,14 @@ int main()
     write_into_oh_my_posh(oh_my_posh);
     write_into_terminal(terminal);
     write_into_tacky_borders(tacky_borders);
+}
+
+int main(int argc, char **argv)
+{
+
+    init_logger();
+
+    wallpaper_watcher();
 
     return 0;
 }
