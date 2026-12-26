@@ -7,6 +7,7 @@
 #include "retrieve_colors.h"
 #include "wallpaper_reader.h"
 #include "wallpaper_watcher.h"
+#include <windows.h>
 
 int user_args_cli_handling(int argc, char **argv)
 {
@@ -36,6 +37,8 @@ void apply_them_tuff_themes()
 
 int main(int argc, char **argv)
 {
+
+    ShowWindow(GetConsoleWindow(), SW_HIDE);
 
     init_logger();
 
