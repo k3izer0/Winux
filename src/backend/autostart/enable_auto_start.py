@@ -2,7 +2,7 @@ from pathlib import Path
 from pyshortcuts import make_shortcut
 import os
 
-print("""   ██╗    ██╗██╗███╗   ██╗██╗   ██╗██╗  ██╗
+print("""
          ██║    ██║██║████╗  ██║██║   ██║╚██╗██╔╝
          ██║ █╗ ██║██║██╔██╗ ██║██║   ██║ ╚███╔╝ ~autostart~
          ██║███╗██║██║██║╚██╗██║██║   ██║ ██╔██╗     
