@@ -53,13 +53,20 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
             break;
         }
         
-        if(!current_node.IsMap()) {
-            //needa debug message here later on
-            log_error("current_node is not a map");
-            return;
-        }
+        if(current_node.IsMap()) {
         
         current_node = current_node[buffer];
+
+        }
+        
+        else if (current_node.IsSequence()) {
+            log_info("info for developer: 'current_node.IsSequence()' statements was reached");
+            int index = std::stoi(buffer);
+            current_node = current_node[index];
+        }
+
+        
+        
         }
     }
 
