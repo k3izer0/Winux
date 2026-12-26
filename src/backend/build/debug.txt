@@ -504,3 +504,315 @@
 2026-12-25 17:10:18 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
 2026-12-25 17:10:18 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
 2026-12-25 17:10:18 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 17:18:11 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 17:18:11 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 17:19:37 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 17:19:37 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:17:48 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:17:48 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:36:57 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:36:57 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:44:40 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:44:40 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:47:28 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:47:28 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:48:51 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:48:51 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:49:42 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:49:42 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:50:41 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:50:41 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:50:52 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:50:52 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:52:49 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:52:49 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\core\retrieve_colors.c:100: Getting colors from color.json
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:91: write_theme() was called
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:137: Finished constructing paths
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:139: Tacky Borders path: C:\Users\Cog\.config\tacky-borders\config.yaml
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:140: Terminal path: C:\Users\Cog\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:141: Cava path: C:\Users\Cog\.config\cava\config
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:53:19 DEBUG C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c:142: Oh My Posh path: C:\Users\Cog\catppuccin.omp.json
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:33: calculating size of the json file
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c:47: creating buffer and allocating enough memory
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:13: C++ YAML mutator initialized!
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
+2026-12-25 19:53:19 INFO  C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp:130: YAML configuration successfully updated
