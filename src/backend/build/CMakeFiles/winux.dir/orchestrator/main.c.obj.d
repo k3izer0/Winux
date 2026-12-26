@@ -248,4 +248,6 @@ CMakeFiles/winux.dir/orchestrator/main.c.obj: \
  C:/msys64/ucrt64/include/pthread_compat.h \
  C:/Development/Winux/src/backend/core/retrieve_colors.h \
  C:/Development/Winux/src/backend/core/wallpaper_reader.h \
- C:\Development\Winux\src\backend\orchestrator\wallpaper_watcher.h
+ C:\Development\Winux\src\backend\orchestrator\wallpaper_watcher.h \
+ C:\Development\Winux\src\backend\orchestrator\check_settings_json.h \
+ C:/Development/Winux/src/backend/external/cJSON.h

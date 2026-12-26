@@ -8,6 +8,7 @@
 #include "wallpaper_reader.h"
 #include "wallpaper_watcher.h"
 #include <windows.h>
+#include "check_settings_json.h"
 
 int user_args_cli_handling(int argc, char **argv)
 {
@@ -17,10 +18,25 @@ int user_args_cli_handling(int argc, char **argv)
         printf("Winux version: 0.0.1");
         exit(0);
     }
+
+    if (argc == 2 && strcmp(argv[1], "--kill") == 0)
+    {
+        printf("winux killed successfully!");
+        // needa kill winux process, does not work rn
+        exit(0);
+    }
 }
 
 void apply_them_tuff_themes()
 {
+
+    cJSON *setting = check_json_settings();
+
+    if (setting == NULL)
+    {
+        log_error("Failed to load settings!");
+        exit(1);
+    }
 
     wchar_t wallpaper_path[MAX_PATH];
 
@@ -30,13 +46,28 @@ void apply_them_tuff_themes()
     retrieve_colors();
     write_theme();
 
-    write_into_oh_my_posh(oh_my_posh);
-    write_into_terminal(terminal);
-    write_into_tacky_borders(tacky_borders);
+    if (IS_APP_ENABLED(setting, "tacky_borders"))
+    {
+        write_into_tacky_borders(tacky_borders);
+    }
+
+    if (IS_APP_ENABLED(setting, "oh_my_posh"))
+    {
+        write_into_oh_my_posh(oh_my_posh);
+    }
+
+    if (IS_APP_ENABLED(setting, "terminal"))
+    {
+        write_into_terminal(terminal);
+    }
+
+    cJSON_Delete(setting);
 }
 
 int main(int argc, char **argv)
 {
+
+    user_args_cli_handling(argc, argv);
 
     ShowWindow(GetConsoleWindow(), SW_HIDE);
 

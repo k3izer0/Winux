@@ -272,6 +272,30 @@ external/cJSON.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\winux.dir\build.make CMakeFiles/winux.dir/external/cJSON.c.s
 .PHONY : external/cJSON.c.s
 
+orchestrator/check_settings_json.obj: orchestrator/check_settings_json.c.obj
+.PHONY : orchestrator/check_settings_json.obj
+
+# target to build an object file
+orchestrator/check_settings_json.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\winux.dir\build.make CMakeFiles/winux.dir/orchestrator/check_settings_json.c.obj
+.PHONY : orchestrator/check_settings_json.c.obj
+
+orchestrator/check_settings_json.i: orchestrator/check_settings_json.c.i
+.PHONY : orchestrator/check_settings_json.i
+
+# target to preprocess a source file
+orchestrator/check_settings_json.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\winux.dir\build.make CMakeFiles/winux.dir/orchestrator/check_settings_json.c.i
+.PHONY : orchestrator/check_settings_json.c.i
+
+orchestrator/check_settings_json.s: orchestrator/check_settings_json.c.s
+.PHONY : orchestrator/check_settings_json.s
+
+# target to generate assembly for a file
+orchestrator/check_settings_json.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\winux.dir\build.make CMakeFiles/winux.dir/orchestrator/check_settings_json.c.s
+.PHONY : orchestrator/check_settings_json.c.s
+
 orchestrator/main.obj: orchestrator/main.c.obj
 .PHONY : orchestrator/main.obj
 
@@ -467,6 +491,9 @@ help:
 	@echo ... external/cJSON.obj
 	@echo ... external/cJSON.i
 	@echo ... external/cJSON.s
+	@echo ... orchestrator/check_settings_json.obj
+	@echo ... orchestrator/check_settings_json.i
+	@echo ... orchestrator/check_settings_json.s
 	@echo ... orchestrator/main.obj
 	@echo ... orchestrator/main.i
 	@echo ... orchestrator/main.s

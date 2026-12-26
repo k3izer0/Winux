@@ -11,6 +11,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/winux.dir/debugging/log.c.obj.d"
   "CMakeFiles/winux.dir/external/cJSON.c.obj"
   "CMakeFiles/winux.dir/external/cJSON.c.obj.d"
+  "CMakeFiles/winux.dir/orchestrator/check_settings_json.c.obj"
+  "CMakeFiles/winux.dir/orchestrator/check_settings_json.c.obj.d"
   "CMakeFiles/winux.dir/orchestrator/main.c.obj"
   "CMakeFiles/winux.dir/orchestrator/main.c.obj.d"
   "CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj"
