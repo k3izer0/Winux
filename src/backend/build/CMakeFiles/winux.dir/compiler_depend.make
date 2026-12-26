@@ -1645,12 +1645,15 @@ CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.obj: C:/Development/Win
   C:/Development/Winux/src/backend/writers_and_mutators/yaml_writer_shared_lib.h
 
 CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj: C:/Development/Winux/src/backend/writers_and_mutators/yaml_writer.cpp \
+  C:/Development/Winux/src/backend/debugging/init_logger.h \
+  C:/Development/Winux/src/backend/debugging/log.h \
   C:/msys64/ucrt64/include/_mingw.h \
   C:/msys64/ucrt64/include/_mingw_locale.h \
   C:/msys64/ucrt64/include/_mingw_mac.h \
   C:/msys64/ucrt64/include/_mingw_off_t.h \
   C:/msys64/ucrt64/include/_mingw_secapi.h \
   C:/msys64/ucrt64/include/_mingw_stat64.h \
+  C:/msys64/ucrt64/include/_mingw_stdarg.h \
   C:/msys64/ucrt64/include/_timeval.h \
   C:/msys64/ucrt64/include/c++/16.2.0/algorithm \
   C:/msys64/ucrt64/include/c++/16.2.0/array \
@@ -1876,6 +1879,7 @@ CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj: C:/Development/Wi
   C:/msys64/ucrt64/include/pthread_unistd.h \
   C:/msys64/ucrt64/include/sched.h \
   C:/msys64/ucrt64/include/signal.h \
+  C:/msys64/ucrt64/include/stdarg.h \
   C:/msys64/ucrt64/include/stddef.h \
   C:/msys64/ucrt64/include/stdint.h \
   C:/msys64/ucrt64/include/stdio.h \
@@ -1890,6 +1894,8 @@ CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj: C:/Development/Wi
   C:/msys64/ucrt64/include/wctype.h \
   C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/limits.h \
   C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/mm_malloc.h \
+  C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdarg.h \
+  C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdbool.h \
   C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stddef.h \
   C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdint.h \
   C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/syslimits.h \
