@@ -86,11 +86,26 @@ CMakeFiles/winux.dir/orchestrator/main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/winux.dir/orchestrator/main.c.s"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Development\Winux\src\backend\orchestrator\main.c -o CMakeFiles\winux.dir\orchestrator\main.c.s
 
+CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj: CMakeFiles/winux.dir/flags.make
+CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj: CMakeFiles/winux.dir/includes_C.rsp
+CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj: C:/Development/Winux/src/backend/orchestrator/wallpaper_watcher.c
+CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj"
+	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj -MF CMakeFiles\winux.dir\orchestrator\wallpaper_watcher.c.obj.d -o CMakeFiles\winux.dir\orchestrator\wallpaper_watcher.c.obj -c C:\Development\Winux\src\backend\orchestrator\wallpaper_watcher.c
+
+CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.i"
+	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Development\Winux\src\backend\orchestrator\wallpaper_watcher.c > CMakeFiles\winux.dir\orchestrator\wallpaper_watcher.c.i
+
+CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.s"
+	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Development\Winux\src\backend\orchestrator\wallpaper_watcher.c -o CMakeFiles\winux.dir\orchestrator\wallpaper_watcher.c.s
+
 CMakeFiles/winux.dir/core/retrieve_colors.c.obj: CMakeFiles/winux.dir/flags.make
 CMakeFiles/winux.dir/core/retrieve_colors.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/core/retrieve_colors.c.obj: C:/Development/Winux/src/backend/core/retrieve_colors.c
 CMakeFiles/winux.dir/core/retrieve_colors.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/winux.dir/core/retrieve_colors.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/winux.dir/core/retrieve_colors.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/core/retrieve_colors.c.obj -MF CMakeFiles\winux.dir\core\retrieve_colors.c.obj.d -o CMakeFiles\winux.dir\core\retrieve_colors.c.obj -c C:\Development\Winux\src\backend\core\retrieve_colors.c
 
 CMakeFiles/winux.dir/core/retrieve_colors.c.i: cmake_force
@@ -105,7 +120,7 @@ CMakeFiles/winux.dir/core/run_matugen.c.obj: CMakeFiles/winux.dir/flags.make
 CMakeFiles/winux.dir/core/run_matugen.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/core/run_matugen.c.obj: C:/Development/Winux/src/backend/core/run_matugen.c
 CMakeFiles/winux.dir/core/run_matugen.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/winux.dir/core/run_matugen.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/winux.dir/core/run_matugen.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/core/run_matugen.c.obj -MF CMakeFiles\winux.dir\core\run_matugen.c.obj.d -o CMakeFiles\winux.dir\core\run_matugen.c.obj -c C:\Development\Winux\src\backend\core\run_matugen.c
 
 CMakeFiles/winux.dir/core/run_matugen.c.i: cmake_force
@@ -120,7 +135,7 @@ CMakeFiles/winux.dir/core/wallpaper_reader.c.obj: CMakeFiles/winux.dir/flags.mak
 CMakeFiles/winux.dir/core/wallpaper_reader.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/core/wallpaper_reader.c.obj: C:/Development/Winux/src/backend/core/wallpaper_reader.c
 CMakeFiles/winux.dir/core/wallpaper_reader.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/winux.dir/core/wallpaper_reader.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/winux.dir/core/wallpaper_reader.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/core/wallpaper_reader.c.obj -MF CMakeFiles\winux.dir\core\wallpaper_reader.c.obj.d -o CMakeFiles\winux.dir\core\wallpaper_reader.c.obj -c C:\Development\Winux\src\backend\core\wallpaper_reader.c
 
 CMakeFiles/winux.dir/core/wallpaper_reader.c.i: cmake_force
@@ -135,7 +150,7 @@ CMakeFiles/winux.dir/debugging/log.c.obj: CMakeFiles/winux.dir/flags.make
 CMakeFiles/winux.dir/debugging/log.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/debugging/log.c.obj: C:/Development/Winux/src/backend/debugging/log.c
 CMakeFiles/winux.dir/debugging/log.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/winux.dir/debugging/log.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/winux.dir/debugging/log.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/debugging/log.c.obj -MF CMakeFiles\winux.dir\debugging\log.c.obj.d -o CMakeFiles\winux.dir\debugging\log.c.obj -c C:\Development\Winux\src\backend\debugging\log.c
 
 CMakeFiles/winux.dir/debugging/log.c.i: cmake_force
@@ -150,7 +165,7 @@ CMakeFiles/winux.dir/debugging/init_logger.c.obj: CMakeFiles/winux.dir/flags.mak
 CMakeFiles/winux.dir/debugging/init_logger.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/debugging/init_logger.c.obj: C:/Development/Winux/src/backend/debugging/init_logger.c
 CMakeFiles/winux.dir/debugging/init_logger.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/winux.dir/debugging/init_logger.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/winux.dir/debugging/init_logger.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/debugging/init_logger.c.obj -MF CMakeFiles\winux.dir\debugging\init_logger.c.obj.d -o CMakeFiles\winux.dir\debugging\init_logger.c.obj -c C:\Development\Winux\src\backend\debugging\init_logger.c
 
 CMakeFiles/winux.dir/debugging/init_logger.c.i: cmake_force
@@ -165,7 +180,7 @@ CMakeFiles/winux.dir/external/cJSON.c.obj: CMakeFiles/winux.dir/flags.make
 CMakeFiles/winux.dir/external/cJSON.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/external/cJSON.c.obj: C:/Development/Winux/src/backend/external/cJSON.c
 CMakeFiles/winux.dir/external/cJSON.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/winux.dir/external/cJSON.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/winux.dir/external/cJSON.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/external/cJSON.c.obj -MF CMakeFiles\winux.dir\external\cJSON.c.obj.d -o CMakeFiles\winux.dir\external\cJSON.c.obj -c C:\Development\Winux\src\backend\external\cJSON.c
 
 CMakeFiles/winux.dir/external/cJSON.c.i: cmake_force
@@ -180,7 +195,7 @@ CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.obj: CMakeFiles/winux.d
 CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.obj: C:/Development/Winux/src/backend/writers_and_mutators/theme_writer.c
 CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.obj -MF CMakeFiles\winux.dir\writers_and_mutators\theme_writer.c.obj.d -o CMakeFiles\winux.dir\writers_and_mutators\theme_writer.c.obj -c C:\Development\Winux\src\backend\writers_and_mutators\theme_writer.c
 
 CMakeFiles/winux.dir/writers_and_mutators/theme_writer.c.i: cmake_force
@@ -195,7 +210,7 @@ CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj: CMakeFiles/winux.di
 CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj: C:/Development/Winux/src/backend/writers_and_mutators/json_writer.c
 CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj -MF CMakeFiles\winux.dir\writers_and_mutators\json_writer.c.obj.d -o CMakeFiles\winux.dir\writers_and_mutators\json_writer.c.obj -c C:\Development\Winux\src\backend\writers_and_mutators\json_writer.c
 
 CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.i: cmake_force
@@ -210,7 +225,7 @@ CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj: CMakeFiles/win
 CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj: C:/Development/Winux/src/backend/writers_and_mutators/flat_json_writer.c
 CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj -MF CMakeFiles\winux.dir\writers_and_mutators\flat_json_writer.c.obj.d -o CMakeFiles\winux.dir\writers_and_mutators\flat_json_writer.c.obj -c C:\Development\Winux\src\backend\writers_and_mutators\flat_json_writer.c
 
 CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.i: cmake_force
@@ -225,7 +240,7 @@ CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj: CMakeFiles/winux.dir
 CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj: CMakeFiles/winux.dir/includes_C.rsp
 CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj: C:/Development/Winux/src/backend/writers_and_mutators/ini_writer.c
 CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj -MF CMakeFiles\winux.dir\writers_and_mutators\ini_writer.c.obj.d -o CMakeFiles\winux.dir\writers_and_mutators\ini_writer.c.obj -c C:\Development\Winux\src\backend\writers_and_mutators\ini_writer.c
 
 CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.i: cmake_force
@@ -240,7 +255,7 @@ CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj: CMakeFiles/winux.
 CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj: CMakeFiles/winux.dir/includes_CXX.rsp
 CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj: C:/Development/Winux/src/backend/writers_and_mutators/yaml_writer.cpp
 CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj: CMakeFiles/winux.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.obj -MF CMakeFiles\winux.dir\writers_and_mutators\yaml_writer.cpp.obj.d -o CMakeFiles\winux.dir\writers_and_mutators\yaml_writer.cpp.obj -c C:\Development\Winux\src\backend\writers_and_mutators\yaml_writer.cpp
 
 CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.i: cmake_force
@@ -254,6 +269,7 @@ CMakeFiles/winux.dir/writers_and_mutators/yaml_writer.cpp.s: cmake_force
 # Object files for target winux
 winux_OBJECTS = \
 "CMakeFiles/winux.dir/orchestrator/main.c.obj" \
+"CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj" \
 "CMakeFiles/winux.dir/core/retrieve_colors.c.obj" \
 "CMakeFiles/winux.dir/core/run_matugen.c.obj" \
 "CMakeFiles/winux.dir/core/wallpaper_reader.c.obj" \
@@ -270,6 +286,7 @@ winux_OBJECTS = \
 winux_EXTERNAL_OBJECTS =
 
 winux.exe: CMakeFiles/winux.dir/orchestrator/main.c.obj
+winux.exe: CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj
 winux.exe: CMakeFiles/winux.dir/core/retrieve_colors.c.obj
 winux.exe: CMakeFiles/winux.dir/core/run_matugen.c.obj
 winux.exe: CMakeFiles/winux.dir/core/wallpaper_reader.c.obj
@@ -286,7 +303,7 @@ winux.exe: C:/vcpkg/installed/x64-mingw-dynamic/debug/lib/libyaml-cppd.dll.a
 winux.exe: CMakeFiles/winux.dir/linkLibs.rsp
 winux.exe: CMakeFiles/winux.dir/objects1.rsp
 winux.exe: CMakeFiles/winux.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX executable winux.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Development\Winux\src\backend\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable winux.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\winux.dir\link.txt --verbose=$(VERBOSE)
 	C:\vcpkg\vcpkg.exe z-applocal --target-binary=C:/Development/Winux/src/backend/build/winux.exe --installed-bin-dir=C:/vcpkg/installed/x64-mingw-dynamic/bin
 

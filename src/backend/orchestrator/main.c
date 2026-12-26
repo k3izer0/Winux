@@ -6,6 +6,7 @@
 #include "init_logger.h"
 #include "retrieve_colors.h"
 #include "wallpaper_reader.h"
+#include "wallpaper_watcher.h"
 
 int user_args_cli_handling(int argc, char **argv)
 {

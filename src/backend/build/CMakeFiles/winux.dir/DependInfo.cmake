@@ -15,6 +15,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "C:/Development/Winux/src/backend/debugging/log.c" "CMakeFiles/winux.dir/debugging/log.c.obj" "gcc" "CMakeFiles/winux.dir/debugging/log.c.obj.d"
   "C:/Development/Winux/src/backend/external/cJSON.c" "CMakeFiles/winux.dir/external/cJSON.c.obj" "gcc" "CMakeFiles/winux.dir/external/cJSON.c.obj.d"
   "C:/Development/Winux/src/backend/orchestrator/main.c" "CMakeFiles/winux.dir/orchestrator/main.c.obj" "gcc" "CMakeFiles/winux.dir/orchestrator/main.c.obj.d"
+  "C:/Development/Winux/src/backend/orchestrator/wallpaper_watcher.c" "CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj" "gcc" "CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj.d"
   "C:/Development/Winux/src/backend/writers_and_mutators/flat_json_writer.c" "CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj" "gcc" "CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj.d"
   "C:/Development/Winux/src/backend/writers_and_mutators/ini_writer.c" "CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj" "gcc" "CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj.d"
   "C:/Development/Winux/src/backend/writers_and_mutators/json_writer.c" "CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj" "gcc" "CMakeFiles/winux.dir/writers_and_mutators/json_writer.c.obj.d"

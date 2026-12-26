@@ -13,6 +13,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/winux.dir/external/cJSON.c.obj.d"
   "CMakeFiles/winux.dir/orchestrator/main.c.obj"
   "CMakeFiles/winux.dir/orchestrator/main.c.obj.d"
+  "CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj"
+  "CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj.d"
   "CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj"
   "CMakeFiles/winux.dir/writers_and_mutators/flat_json_writer.c.obj.d"
   "CMakeFiles/winux.dir/writers_and_mutators/ini_writer.c.obj"

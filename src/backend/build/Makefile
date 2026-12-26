@@ -296,6 +296,30 @@ orchestrator/main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\winux.dir\build.make CMakeFiles/winux.dir/orchestrator/main.c.s
 .PHONY : orchestrator/main.c.s
 
+orchestrator/wallpaper_watcher.obj: orchestrator/wallpaper_watcher.c.obj
+.PHONY : orchestrator/wallpaper_watcher.obj
+
+# target to build an object file
+orchestrator/wallpaper_watcher.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\winux.dir\build.make CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.obj
+.PHONY : orchestrator/wallpaper_watcher.c.obj
+
+orchestrator/wallpaper_watcher.i: orchestrator/wallpaper_watcher.c.i
+.PHONY : orchestrator/wallpaper_watcher.i
+
+# target to preprocess a source file
+orchestrator/wallpaper_watcher.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\winux.dir\build.make CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.i
+.PHONY : orchestrator/wallpaper_watcher.c.i
+
+orchestrator/wallpaper_watcher.s: orchestrator/wallpaper_watcher.c.s
+.PHONY : orchestrator/wallpaper_watcher.s
+
+# target to generate assembly for a file
+orchestrator/wallpaper_watcher.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\winux.dir\build.make CMakeFiles/winux.dir/orchestrator/wallpaper_watcher.c.s
+.PHONY : orchestrator/wallpaper_watcher.c.s
+
 writers_and_mutators/flat_json_writer.obj: writers_and_mutators/flat_json_writer.c.obj
 .PHONY : writers_and_mutators/flat_json_writer.obj
 
@@ -446,6 +470,9 @@ help:
 	@echo ... orchestrator/main.obj
 	@echo ... orchestrator/main.i
 	@echo ... orchestrator/main.s
+	@echo ... orchestrator/wallpaper_watcher.obj
+	@echo ... orchestrator/wallpaper_watcher.i
+	@echo ... orchestrator/wallpaper_watcher.s
 	@echo ... writers_and_mutators/flat_json_writer.obj
 	@echo ... writers_and_mutators/flat_json_writer.i
 	@echo ... writers_and_mutators/flat_json_writer.s
