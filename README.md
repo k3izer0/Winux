@@ -24,7 +24,7 @@ But I don't want Winux to be limited to just a few applications that I personall
 
 ### Known issues
 
-- YAML mutator not working as intented.
+- YAML mutator not working as intented. [FIXED]
 - Verify file paths and working directory handling after the project restructure.
 - Improve error handling and debugging output.
 
