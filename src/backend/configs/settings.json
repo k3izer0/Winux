@@ -1,5 +1,5 @@
 {
-  "tacky_borders": true,
+  "tacky_borders": false,
   "oh_my_posh": true,
   "cava": true,
   "terminal": true
