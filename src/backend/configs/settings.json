@@ -2,5 +2,6 @@
   "tacky_borders": false,
   "oh_my_posh": true,
   "cava": true,
-  "terminal": true
+  "terminal": true,
+  "TerminalTrail":true
 }

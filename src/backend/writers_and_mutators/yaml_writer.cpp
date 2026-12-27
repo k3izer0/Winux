@@ -44,7 +44,7 @@ void yaml_mutator(const char path[], winuxColors color_args[], unsigned int size
 
                     current_node[buffer] = color_args[i].value;
                 }
-
+                
                 else if (current_node.IsSequence()) {
 
                     try {

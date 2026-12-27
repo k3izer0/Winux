@@ -17,6 +17,7 @@ typedef struct
     const char *rel_path;
 } apps;
 
+char terminal_trail_path[512];
 char tacky_borders[512];
 char terminal[512];
 char cava[512];
@@ -85,6 +86,40 @@ void write_into_tacky_borders(char path_of_tacky[])
     yaml_mutator(path_of_tacky, tacky_color, size);
 }
 
+void write_into_terminal_trail_path(char path_to_json[]) 
+{
+    ColorChanges terminal_trail_colors[] = {
+    {"background", background},
+    {"foreground", on_surface},
+    {"cursorColor", primary},
+    {"selectionBackground", on_surface_variant},
+
+    {"black", surface},
+    {"red", error},
+    {"green", secondary},
+    {"yellow", tertiary},
+    {"blue", primary},
+    {"purple", primary_container},
+    {"cyan", secondary},
+    {"white", on_surface},
+
+    {"brightBlack", outline},
+    {"brightRed", error},
+    {"brightGreen", secondary},
+    {"brightYellow", tertiary},
+    {"brightBlue", primary},
+    {"brightPurple", primary_container},
+    {"brightCyan", on_surface_variant},
+    {"brightWhite", on_surface}
+    };
+
+    size_t size = sizeof(terminal_trail_colors)/sizeof(terminal_trail_colors[0]);
+
+    write_json_into_file(path_to_json, terminal_trail_colors, size, "Winux", "schemes", "name");
+
+
+}
+
 void write_theme()
 {
 
@@ -133,6 +168,8 @@ void write_theme()
     snprintf(cava, sizeof(cava), "%s%s", home, app_conf[1].rel_path);
 
     snprintf(oh_my_posh, sizeof(oh_my_posh), "%s%s", home, app_conf[2].rel_path);
+
+    snprintf(terminal_trail_path, sizeof(terminal_trail_path), "%s\\Packages\\TerminalTrail_7qg7a53q3m1ay\\LocalState\\settings.json", loc_app_data);
 
     log_debug("Finished constructing paths");
 

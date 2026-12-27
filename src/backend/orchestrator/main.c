@@ -61,6 +61,11 @@ void apply_them_tuff_themes()
         write_into_terminal(terminal);
     }
 
+    if (IS_APP_ENABLED(setting,"TerminalTrail"))
+    {
+        write_into_terminal_trail_path(terminal_trail_path);
+    }
+
     cJSON_Delete(setting);
 }
 
