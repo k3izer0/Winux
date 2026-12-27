@@ -1,0 +1,140 @@
+{
+"$help":"https://aka.ms/terminal-documentation",
+"$schema":"https://raw.githubusercontent.com/microsoft/terminal/main/doc/cascadia/profiles.schema.json",
+"launchMode":"focus",
+"actions":[{
+"command":"toggleFocusMode",
+"id":"User.toggleFocusMode"
+}],
+"copyFormatting":"none",
+"copyOnSelect":false,
+"defaultProfile":"{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+"keybindings":[{
+"id":"Terminal.CopyToClipboard",
+"keys":"ctrl+c"
+}, {
+"id":"Terminal.PasteFromClipboard",
+"keys":"ctrl+v"
+}, {
+"id":"Terminal.DuplicatePaneAuto",
+"keys":"alt+shift+d"
+}, {
+"id":"User.toggleFocusMode",
+"keys":"f10"
+}],
+"newTabMenu":[{
+"type":"remainingProfiles"
+}],
+"profiles":{
+"defaults":{
+"colorScheme":"Winux"
+},
+"list":[{
+"commandline":"%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+"font":{
+"face":"JetBrainsMono Nerd Font Propo"
+},
+"guid":"{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+"hidden":false,
+"name":"Windows PowerShell",
+"opacity":70,
+"useAcrylic":true
+}, {
+"commandline":"%SystemRoot%\\System32\\cmd.exe",
+"font":{
+"face":"JetBrainsMono Nerd Font"
+},
+"guid":"{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+"hidden":false,
+"name":"Command Prompt",
+"opacity":70,
+"tabColor":"#E5BDC1",
+"useAcrylic":true
+}, {
+"colorScheme":"Winux",
+"cursorShape":"filledBox",
+"cursorTrail":true,
+"font":{
+"face":"JetBrainsMono Nerd Font Propo",
+"size":14,
+"weight":"bold"
+},
+"guid":"{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+"hidden":false,
+"name":"PowerShell",
+"opacity":62,
+"source":"Windows.Terminal.PowershellCore",
+"useAcrylic":true
+}, {
+"font":{
+"face":"JetBrainsMono Nerd Font"
+},
+"guid":"{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+"hidden":false,
+"name":"Azure Cloud Shell",
+"opacity":62,
+"source":"Windows.Terminal.Azure",
+"useAcrylic":true
+}, {
+"font":{
+"face":"JetBrainsMono Nerd Font"
+},
+"guid":"{a5a97cb8-8961-5535-816d-772efe0c6a3f}",
+"hidden":false,
+"name":"Arch",
+"opacity":62,
+"source":"Windows.Terminal.Wsl",
+"useAcrylic":true
+}]
+},
+"rendering.graphicsAPI":"direct3d11",
+"schemes":[{
+"background":"#272E33",
+"black":"#272E33",
+"blue":"#7FBBB3",
+"brightBlack":"#54646E",
+"brightBlue":"#9FCCC6",
+"brightCyan":"#A2D0AD",
+"brightGreen":"#BDD0A0",
+"brightPurple":"#E0B3C8",
+"brightRed":"#EC9EA0",
+"brightWhite":"#DED4BF",
+"brightYellow":"#E4CD9F",
+"cursorColor":"#F3F5D9",
+"cyan":"#83C092",
+"foreground":"#D3C6AA",
+"green":"#A7C080",
+"name":"Everforest",
+"purple":"#D699B6",
+"red":"#E67E80",
+"selectionBackground":"#F3F5D9",
+"white":"#D3C6AA",
+"yellow":"#DBBC7F"
+}, {
+"background":"#0f1417",
+"black":"#0f1417",
+"blue":"#8bd0f0",
+"brightBlack":"#8a9297",
+"brightBlue":"#8bd0f0",
+"brightCyan":"#c0c8cd",
+"brightGreen":"#b4cad6",
+"brightPurple":"#004d64",
+"brightRed":"#ffb4ab",
+"brightWhite":"#dfe3e7",
+"brightYellow":"#c6c2ea",
+"cursorColor":"#8bd0f0",
+"cyan":"#b4cad6",
+"foreground":"#dfe3e7",
+"green":"#b4cad6",
+"name":"Winux",
+"purple":"#004d64",
+"red":"#ffb4ab",
+"selectionBackground":"#c0c8cd",
+"white":"#dfe3e7",
+"yellow":"#c6c2ea"
+}],
+"showTabsInTitlebar":true,
+"tabWidthMode":"compact",
+"themes":[],
+"useAcrylicInTabRow":true
+}

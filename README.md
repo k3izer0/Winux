@@ -1,6 +1,6 @@
 # Winux
 
-## What is Winux?
+## What is Winux?z
 
 Winux is a dynamic theming tool for Windows, inspired by the customization and theming tools commonly found on Linux.
 
@@ -33,6 +33,23 @@ First, clone the repository:
 ```bash
 git clone https://github.com/k3izer0/Winux.git
 ```
+
+**IMPORTANT: Initial configuration**
+
+Before launching Winux for the first time, there are a few things you need to configure.
+
+First, head to the `configs` directory and open `settings.json`. There, you can enable or disable applications you want Winux to theme. Simply change `true` to `false` for any applications you don't want to be automatically themed.
+
+**Terminal configuration:**
+
+For both supported terminals, you'll need to manually add a color scheme and name it `winux`. If you also want your terminal cursor to be dynamically themed, make sure to add a cursor color to the scheme as well.
+
+**Window borders:**
+
+You'll also need to copy my Tacky Borders configuration. Feel free to change the border radius and other visual settings to your liking. Winux only relies on the configuration's structure, not the actual values.
+
+You can find the terminal schemes and Tacky Borders configuration in the `templates` directory.
+
 
 ### 2. Navigate to the build directory
 
