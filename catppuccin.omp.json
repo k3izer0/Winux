@@ -1,0 +1,63 @@
+{
+	"$schema":	"https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+	"streaming":	100,
+	"palette":	{
+		"os":	"#dfe3e7",
+		"pink":	"#c6c2ea",
+		"lavender":	"#004d64",
+		"blue":	"#8bd0f0",
+		"wight":	"#dfe3e7",
+		"text":	"#0f1417"
+	},
+	"blocks":	[{
+			"alignment":	"left",
+			"segments":	[{
+					"background":	"p:blue",
+					"foreground":	"p:wight",
+					"powerline_symbol":	"",
+					"leading_diamond":	"",
+					"style":	"diamond",
+					"template":	"󰣇 ",
+					"type":	"os"
+				}, {
+					"background":	"p:blue",
+					"foreground":	"p:text",
+					"powerline_symbol":	"",
+					"style":	"diamond",
+					"template":	":",
+					"type":	"session"
+				}, {
+					"background":	"p:pink",
+					"foreground":	"p:text",
+					"options":	{
+						"folder_icon":	"....",
+						"home_icon":	"~",
+						"style":	"agnoster_short"
+					},
+					"powerline_symbol":	"",
+					"style":	"powerline",
+					"template":	" {{ .Path }}",
+					"type":	"path"
+				}, {
+					"background":	"p:lavender",
+					"foreground":	"p:text",
+					"style":	"powerline",
+					"options":	{
+						"branch_icon":	" ",
+						"cherry_pick_icon":	" ",
+						"commit_icon":	" ",
+						"merge_icon":	" ",
+						"no_commits_icon":	" ",
+						"rebase_icon":	" ",
+						"revert_icon":	" ",
+						"tag_icon":	" "
+					},
+					"powerline_symbol":	"",
+					"template":	" {{ .HEAD }}",
+					"type":	"git"
+				}],
+			"type":	"prompt"
+		}],
+	"final_space":	true,
+	"version":	4
+}
