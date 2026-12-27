@@ -25,9 +25,10 @@ if not winux_executable.is_file():
 if not winux_short_cut.is_file():
     print("[FALSE]")
     print("[CREATING WINUX LINKABLE...]")
-    make_shortcut(str(winux_executable), name, folder = "Startup")
+    make_shortcut(str(winux_executable), name, folder = "Startup", working_dir=str(winux_executable.parent))
     print("[CREATED SUCCESSFULLY]")
 
 else:
     print("[TRUE]")
     print("shortcut for winux already exists.")
+
