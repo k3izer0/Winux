@@ -66,6 +66,10 @@ void apply_them_tuff_themes()
         write_into_terminal_trail_path(terminal_trail_path);
     }
 
+    if (IS_APP_ENABLED(setting,"winbar")) {
+        write_into_winbar("C:\\Development\\winbar\\components\\config.json");
+    }
+
     cJSON_Delete(setting);
 }
 

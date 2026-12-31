@@ -3,6 +3,7 @@
   "oh_my_posh": true,
   "cava": true,
   "terminal": false,
-  "TerminalTrail":true
+  "TerminalTrail":true,
+  "winbar": true
 }
 

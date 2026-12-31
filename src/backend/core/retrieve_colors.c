@@ -20,6 +20,9 @@ char background[16];
 char surface[16];
 char surface_container[16];
 
+char surface_container_lowest[16];
+char surface_container_low[16];
+
 char on_surface[16];
 char on_surface_variant[16];
 
@@ -118,6 +121,9 @@ void retrieve_colors()
 
     strcpy(outline, GET_COLOR("outline"));
     strcpy(outline_variant, GET_COLOR("outline_variant"));
+
+    strcpy(surface_container_lowest, GET_COLOR("surface_container_lowest"));
+    strcpy(surface_container_low, GET_COLOR("surface_container_low"));
 
     // need proper error handling here later on
 

@@ -13,6 +13,9 @@ extern char on_primary[16];
 extern char primary_container[16];
 extern char on_primary_container[16];
 
+extern char surface_container_lowest[16];
+extern char surface_container_low[16];
+
 extern char secondary[16];
 extern char tertiary[16];
 

@@ -57,20 +57,45 @@ void write_into_oh_my_posh(char path_of_json[])
 {
 
     ColorChanges omp_colors[] = {
-        {"os", on_surface},
-        {"pink", tertiary},
-        {"lavender", primary_container},
-        {"blue", primary},
-        {"wight", on_surface},
-        {"text", background}};
+    {"os", on_surface},
+    {"pink", tertiary},
+    {"lavender", primary_container},
+    {"blue", primary},
+    {"text", background},
+    {"wight", on_surface}
+    
+    };
 
     int size = sizeof(omp_colors) / sizeof(omp_colors[0]);
 
     write_json_into_file_flat(
         path_of_json,
         omp_colors,
-        sizeof(omp_colors) / sizeof(omp_colors[0]),
+        size,
         "palette");
+}
+
+void write_into_winbar (char path_to_json[]) 
+
+{
+
+    ColorChanges winbar[] = {
+    {"workspace_dots", outline},
+    {"workspace_indicator", primary},
+    {"icons", on_surface},
+    {"background", surface_container_lowest},
+    {"second_background", surface_container_low},
+    {"muted", on_surface_variant}
+    };
+
+    int size = sizeof(winbar) / sizeof(winbar[0]);
+
+    write_json_into_file_flat (
+        path_to_json,
+        winbar,
+        size,
+        "scheme"
+    );
 }
 
 void write_into_tacky_borders(char path_of_tacky[])
