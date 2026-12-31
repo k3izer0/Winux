@@ -66,8 +66,15 @@ void apply_them_tuff_themes()
         write_into_terminal_trail_path(terminal_trail_path);
     }
 
+    char *localappdata = getenv("LOCALAPPDATA");
+
+    char path[1024];
+
+    snprintf(path, sizeof(path), "%s\\quickshell\\winbar\\config.json", localappdata);
+
+
     if (IS_APP_ENABLED(setting,"winbar")) {
-        write_into_winbar("C:\\Development\\winbar\\components\\config.json");
+        write_into_winbar(path);
     }
 
     cJSON_Delete(setting);
